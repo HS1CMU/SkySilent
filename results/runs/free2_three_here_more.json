@@ -1,0 +1,2131 @@
+{
+ "session": "free2",
+ "readers": [
+  "tuned A",
+  "flare tuned",
+  "braven tuned"
+ ],
+ "calib": "calib2+more",
+ "model": "gpt-6.3-astra",
+ "effort": "low",
+ "tier": null,
+ "parallel": true,
+ "post_roll": 0.4,
+ "rows": [
+  {
+   "guesses": {
+    "LIPS, tuned to this speaker [tuned A]": [
+     "add this talk to my playlist",
+     "add this stock to my playlist",
+     "add this song to my playlist",
+     "add this dog to my playlist",
+     "add this document to my playlist"
+    ],
+    "LIPS, tuned to this speaker [flare tuned]": [
+     "add this slot to my place",
+     "add this scholar to my place",
+     "add this dollar to my place",
+     "add this scotter to my place",
+     "add this scott to my place"
+    ],
+    "LIPS, tuned to this speaker [braven tuned]": [
+     "add this dog to my plates",
+     "add this dog to my pillies",
+     "add this dog to my place",
+     "add this dock to my plates",
+     "add the stock to my plates"
+    ]
+   },
+   "local_s": 1.0770460840140004,
+   "encode_s": 0.34954408401972614,
+   "search_s": 0.7275019999942742,
+   "how": "combined",
+   "text": "add this song to my playlist",
+   "cloud_s": 1.3559718749893364,
+   "usage": {
+    "input_tokens": 413,
+    "input_tokens_details": {
+     "cache_write_tokens": 0,
+     "cache_write_tokens_details": {
+      "ttl_12h_tokens": 0,
+      "ttl_30m_tokens": 0
+     },
+     "cached_tokens": 0
+    },
+    "output_tokens": 10,
+    "output_tokens_details": {
+     "reasoning_tokens": 0
+    },
+    "total_tokens": 423
+   },
+   "key": "g10_1",
+   "ref": "add this song to my playlist",
+   "crop_s": 0.02106358399032615,
+   "clip_s": 3.8,
+   "skydive_s": 0.0,
+   "total_s": 2.854081542993663
+  },
+  {
+   "guesses": {
+    "LIPS, tuned to this speaker [tuned A]": [
+     "share this document with my manager",
+     "check this document with my manager",
+     "share this argument with my manager",
+     "share this ceremony with my manager",
+     "share this table with my manager"
+    ],
+    "LIPS, tuned to this speaker [flare tuned]": [
+     "check this document with my manager",
+     "check this opening with my manager",
+     "chair this document with my manager",
+     "check this topic with my manager",
+     "share this document with my manager"
+    ],
+    "LIPS, tuned to this speaker [braven tuned]": [
+     "check this document with my manager",
+     "check this termin with my manager",
+     "check this derby with my manager",
+     "check this turbly with my manager",
+     "check this doclement with my manager"
+    ]
+   },
+   "local_s": 1.1708670420048293,
+   "encode_s": 0.42746491701109335,
+   "search_s": 0.7434021249937359,
+   "how": "combined",
+   "text": "share this document with my manager",
+   "cloud_s": 1.6789678749919403,
+   "usage": {
+    "input_tokens": 411,
+    "input_tokens_details": {
+     "cache_write_tokens": 0,
+     "cache_write_tokens_details": {
+      "ttl_12h_tokens": 0,
+      "ttl_30m_tokens": 0
+     },
+     "cached_tokens": 0
+    },
+    "output_tokens": 10,
+    "output_tokens_details": {
+     "reasoning_tokens": 0
+    },
+    "total_tokens": 421
+   },
+   "key": "g11_1",
+   "ref": "share this document with my manager",
+   "crop_s": 0.01964933398994617,
+   "clip_s": 4.2,
+   "skydive_s": 0.0,
+   "total_s": 3.2694842509867157
+  },
+  {
+   "guesses": {
+    "LIPS, tuned to this speaker [tuned A]": [
+     "what is the dark color for this",
+     "what is the circuitry for this",
+     "what is the targeting for this",
+     "what is the circular for this",
+     "what is the shortcut for this"
+    ],
+    "LIPS, tuned to this speaker [flare tuned]": [
+     "what is the jolly link for this",
+     "what is the shortcut for this",
+     "what is the chocolate for this",
+     "what is the jockey for this",
+     "what is the joint link for this"
+    ],
+    "LIPS, tuned to this speaker [braven tuned]": [
+     "what is the journey like for this",
+     "what is the shirt like for this",
+     "what is the joy like for this",
+     "what is the shirt line for this",
+     "what is the shirting like for this"
+    ]
+   },
+   "local_s": 1.037204499996733,
+   "encode_s": 0.4156848329876084,
+   "search_s": 0.6215196670091245,
+   "how": "combined",
+   "text": "what is the shortcut for this",
+   "cloud_s": 1.7377058340061922,
+   "usage": {
+    "input_tokens": 419,
+    "input_tokens_details": {
+     "cache_write_tokens": 0,
+     "cache_write_tokens_details": {
+      "ttl_12h_tokens": 0,
+      "ttl_30m_tokens": 0
+     },
+     "cached_tokens": 0
+    },
+    "output_tokens": 10,
+    "output_tokens_details": {
+     "reasoning_tokens": 0
+    },
+    "total_tokens": 429
+   },
+   "key": "g12_1",
+   "ref": "what is the shortcut for this",
+   "crop_s": 0.019885791989509016,
+   "clip_s": 4.32,
+   "skydive_s": 0.0,
+   "total_s": 3.194796125992434
+  },
+  {
+   "guesses": {
+    "LIPS, tuned to this speaker [tuned A]": [
+     "drop this folder into a square",
+     "drop this photo into a square",
+     "drop this folder near a square",
+     "drop this folder near the square",
+     "drop this photo into a screen"
+    ],
+    "LIPS, tuned to this speaker [flare tuned]": [
+     "crop this photo near a square",
+     "crop his photo near a square",
+     "drop his photo near a square",
+     "crop this photo near the square",
+     "drop this photo near a square"
+    ],
+    "LIPS, tuned to this speaker [braven tuned]": [
+     "crop his foldo near a square",
+     "crop his foldo near the square",
+     "crop his photo near a square",
+     "crop his photo near the square",
+     "crop his foldow near a square"
+    ]
+   },
+   "local_s": 1.1117802500084508,
+   "encode_s": 0.3790835420077201,
+   "search_s": 0.7326967080007307,
+   "how": "combined",
+   "text": "crop this photo into a square",
+   "cloud_s": 1.2569229590008035,
+   "usage": {
+    "input_tokens": 412,
+    "input_tokens_details": {
+     "cache_write_tokens": 0,
+     "cache_write_tokens_details": {
+      "ttl_12h_tokens": 0,
+      "ttl_30m_tokens": 0
+     },
+     "cached_tokens": 0
+    },
+    "output_tokens": 10,
+    "output_tokens_details": {
+     "reasoning_tokens": 0
+    },
+    "total_tokens": 422
+   },
+   "key": "g13_1",
+   "ref": "crop this photo into a square",
+   "crop_s": 0.016998417006107047,
+   "clip_s": 3.68,
+   "skydive_s": 0.0,
+   "total_s": 2.7857016260153613
+  },
+  {
+   "guesses": {
+    "LIPS, tuned to this speaker [tuned A]": [
+     "make this background just buried",
+     "make this background just married",
+     "make the background just buried",
+     "make the background just married",
+     "make this background just parent"
+    ],
+    "LIPS, tuned to this speaker [flare tuned]": [
+     "make the background transparent",
+     "make this background transparent",
+     "make the background trust parent",
+     "meet the background transparent",
+     "make the background just parent"
+    ],
+    "LIPS, tuned to this speaker [braven tuned]": [
+     "make this background transparent",
+     "make this background just parent",
+     "my this background transparent",
+     "make the background transparent",
+     "money this background transparent"
+    ]
+   },
+   "local_s": 0.9982804169994779,
+   "encode_s": 0.41716879201703705,
+   "search_s": 0.5811116249824408,
+   "how": "combined",
+   "text": "make this background transparent",
+   "cloud_s": 1.104358458018396,
+   "usage": {
+    "input_tokens": 387,
+    "input_tokens_details": {
+     "cache_write_tokens": 0,
+     "cache_write_tokens_details": {
+      "ttl_12h_tokens": 0,
+      "ttl_30m_tokens": 0
+     },
+     "cached_tokens": 0
+    },
+    "output_tokens": 8,
+    "output_tokens_details": {
+     "reasoning_tokens": 0
+    },
+    "total_tokens": 395
+   },
+   "key": "g14_1",
+   "ref": "make the background transparent",
+   "crop_s": 0.018907624995335937,
+   "clip_s": 4.04,
+   "skydive_s": 0.0,
+   "total_s": 2.52154650001321
+  },
+  {
+   "guesses": {
+    "LIPS, tuned to this speaker [tuned A]": [
+     "next to the office printer",
+     "next to the first printer",
+     "next to the fist printer",
+     "next to the fixed printer",
+     "next to the fence printer"
+    ],
+    "LIPS, tuned to this speaker [flare tuned]": [
+     "the next took off this printer",
+     "next took off this printer",
+     "the next took off this breeder",
+     "the next took off this preacher",
+     "the next turn off this printer"
+    ],
+    "LIPS, tuned to this speaker [braven tuned]": [
+     "connect to a fixed printer",
+     "get to a fixed printer",
+     "next to a fixed printer",
+     "connect to a fix printer",
+     "get to a fist printer"
+    ]
+   },
+   "local_s": 0.983644916996127,
+   "encode_s": 0.37970929199946113,
+   "search_s": 0.6039356249966659,
+   "how": "combined",
+   "text": "connect to the office printer",
+   "cloud_s": 1.204514916986227,
+   "usage": {
+    "input_tokens": 398,
+    "input_tokens_details": {
+     "cache_write_tokens": 0,
+     "cache_write_tokens_details": {
+      "ttl_12h_tokens": 0,
+      "ttl_30m_tokens": 0
+     },
+     "cached_tokens": 0
+    },
+    "output_tokens": 9,
+    "output_tokens_details": {
+     "reasoning_tokens": 0
+    },
+    "total_tokens": 407
+   },
+   "key": "g15_1",
+   "ref": "connect to the office printer",
+   "crop_s": 0.017264166002860293,
+   "clip_s": 3.72,
+   "skydive_s": 0.0,
+   "total_s": 2.6054239999852142
+  },
+  {
+   "guesses": {
+    "LIPS, tuned to this speaker [tuned A]": [
+     "remind me to call the case on monday",
+     "remind me to call the gates on monday",
+     "remind me to hold the gates on monday",
+     "remind me to call the dentist on monday",
+     "remind me to order the gases on monday"
+    ],
+    "LIPS, tuned to this speaker [flare tuned]": [
+     "remind me to call the dentist on monday",
+     "remind me to call the guns on monday",
+     "remind me to call the dancer on monday",
+     "remind me to call the dead end on monday",
+     "remind me to call the titan on monday"
+    ],
+    "LIPS, tuned to this speaker [braven tuned]": [
+     "remind me to all the guests on monday",
+     "remand me to all the guests on monday",
+     "remind me to all the gases on monday",
+     "remand me to all the gases on monday",
+     "remind me to all the guesses on monday"
+    ]
+   },
+   "local_s": 1.40391629197984,
+   "encode_s": 0.47345016698818654,
+   "search_s": 0.9304661249916535,
+   "how": "combined",
+   "text": "remind me to call the dentist on monday",
+   "cloud_s": 1.5289267499756534,
+   "usage": {
+    "input_tokens": 442,
+    "input_tokens_details": {
+     "cache_write_tokens": 0,
+     "cache_write_tokens_details": {
+      "ttl_12h_tokens": 0,
+      "ttl_30m_tokens": 0
+     },
+     "cached_tokens": 0
+    },
+    "output_tokens": 13,
+    "output_tokens_details": {
+     "reasoning_tokens": 0
+    },
+    "total_tokens": 455
+   },
+   "key": "g16_1",
+   "ref": "remind me to call the dentist on monday",
+   "crop_s": 0.022364625008776784,
+   "clip_s": 4.76,
+   "skydive_s": 0.0,
+   "total_s": 3.35520766696427
+  },
+  {
+   "guesses": {
+    "LIPS, tuned to this speaker [tuned A]": [
+     "add up this time for me",
+     "end up this time for me",
+     "add up this column for me",
+     "hand up this time for me",
+     "add up this term for me"
+    ],
+    "LIPS, tuned to this speaker [flare tuned]": [
+     "add up this column for me",
+     "end up this column for me",
+     "head up this column for me",
+     "hand up this column for me",
+     "had up this column for me"
+    ],
+    "LIPS, tuned to this speaker [braven tuned]": [
+     "add up this tarp for me",
+     "add up this carb for me",
+     "add up this startup for me",
+     "add up the startup for me",
+     "add up this tart for me"
+    ]
+   },
+   "local_s": 0.9468181669944897,
+   "encode_s": 0.3727267080103047,
+   "search_s": 0.574091458984185,
+   "how": "combined",
+   "text": "add up this column for me",
+   "cloud_s": 1.4126347919809632,
+   "usage": {
+    "input_tokens": 409,
+    "input_tokens_details": {
+     "cache_write_tokens": 0,
+     "cache_write_tokens_details": {
+      "ttl_12h_tokens": 0,
+      "ttl_30m_tokens": 0
+     },
+     "cached_tokens": 0
+    },
+    "output_tokens": 10,
+    "output_tokens_details": {
+     "reasoning_tokens": 0
+    },
+    "total_tokens": 419
+   },
+   "key": "g17_1",
+   "ref": "add up this column for me",
+   "crop_s": 0.01719179199426435,
+   "clip_s": 3.68,
+   "skydive_s": 0.0,
+   "total_s": 2.776644750969717
+  },
+  {
+   "guesses": {
+    "LIPS, tuned to this speaker [tuned A]": [
+     "empty the trash",
+     "empty this trash",
+     "empty the tracks",
+     "empty the scratch",
+     "empty the traction"
+    ],
+    "LIPS, tuned to this speaker [flare tuned]": [
+     "empty the track",
+     "empty the trash",
+     "empty the traction",
+     "empty the tracks",
+     "empty the tracker"
+    ],
+    "LIPS, tuned to this speaker [braven tuned]": [
+     "empt the trash",
+     "empt this trash",
+     "empt this crash"
+    ]
+   },
+   "local_s": 0.7427831249951851,
+   "encode_s": 0.314166334021138,
+   "search_s": 0.42861679097404703,
+   "how": "combined",
+   "text": "empty the trash",
+   "cloud_s": 1.478111959004309,
+   "usage": {
+    "input_tokens": 356,
+    "input_tokens_details": {
+     "cache_write_tokens": 0,
+     "cache_write_tokens_details": {
+      "ttl_12h_tokens": 0,
+      "ttl_30m_tokens": 0
+     },
+     "cached_tokens": 0
+    },
+    "output_tokens": 7,
+    "output_tokens_details": {
+     "reasoning_tokens": 0
+    },
+    "total_tokens": 363
+   },
+   "key": "g18_1",
+   "ref": "empty the trash",
+   "crop_s": 0.013134917011484504,
+   "clip_s": 2.8,
+   "skydive_s": 0.0,
+   "total_s": 2.6340300010109785
+  },
+  {
+   "guesses": {
+    "LIPS, tuned to this speaker [tuned A]": [
+     "switch to the next desktop",
+     "switch to the end desktop",
+     "switch to the other desktop",
+     "switch to the connecting desktop",
+     "switch to the next testing number"
+    ],
+    "LIPS, tuned to this speaker [flare tuned]": [
+     "switch to the other desktop",
+     "switch to the next desktop",
+     "switch to the end desktop",
+     "switch to the end of desktop",
+     "switch to another desktop"
+    ],
+    "LIPS, tuned to this speaker [braven tuned]": [
+     "switch to the length nesting up",
+     "swich to the length nesting up",
+     "switch to the length desktop",
+     "switch to the length as the cup",
+     "switch to the neck as the cup"
+    ]
+   },
+   "local_s": 1.1437132080027368,
+   "encode_s": 0.3827777919941582,
+   "search_s": 0.7609354160085786,
+   "how": "combined",
+   "text": "switch to the next desktop",
+   "cloud_s": 1.6339580000203568,
+   "usage": {
+    "input_tokens": 402,
+    "input_tokens_details": {
+     "cache_write_tokens": 0,
+     "cache_write_tokens_details": {
+      "ttl_12h_tokens": 0,
+      "ttl_30m_tokens": 0
+     },
+     "cached_tokens": 0
+    },
+    "output_tokens": 9,
+    "output_tokens_details": {
+     "reasoning_tokens": 0
+    },
+    "total_tokens": 411
+   },
+   "key": "g19_1",
+   "ref": "switch to the other desktop",
+   "crop_s": 0.017622375016799197,
+   "clip_s": 3.84,
+   "skydive_s": 0.0,
+   "total_s": 3.1952935830398927
+  },
+  {
+   "guesses": {
+    "LIPS, tuned to this speaker [tuned A]": [
+     "open the settings for this app",
+     "open this list for this app",
+     "open this sentence for this app",
+     "open this settings for this app",
+     "open these settings for this app"
+    ],
+    "LIPS, tuned to this speaker [flare tuned]": [
+     "open the sentence for this tab",
+     "open a sentence for this tab",
+     "open the sentence for the tab",
+     "open a sentence for the tab",
+     "open the sentence for the tap"
+    ],
+    "LIPS, tuned to this speaker [braven tuned]": [
+     "open the sentence for this app",
+     "open the sentence for this tab",
+     "open the sentence for this tap",
+     "open the sendence for this app",
+     "open this sentence for this app"
+    ]
+   },
+   "local_s": 0.9336760829901323,
+   "encode_s": 0.3738862919854,
+   "search_s": 0.5597897910047323,
+   "how": "combined",
+   "text": "open the settings for this app",
+   "cloud_s": 1.966215166990878,
+   "usage": {
+    "input_tokens": 410,
+    "input_tokens_details": {
+     "cache_write_tokens": 0,
+     "cache_write_tokens_details": {
+      "ttl_12h_tokens": 0,
+      "ttl_30m_tokens": 0
+     },
+     "cached_tokens": 0
+    },
+    "output_tokens": 10,
+    "output_tokens_details": {
+     "reasoning_tokens": 0
+    },
+    "total_tokens": 420
+   },
+   "key": "g1_1",
+   "ref": "open the settings for this app",
+   "crop_s": 0.016303959011565894,
+   "clip_s": 3.48,
+   "skydive_s": 0.0,
+   "total_s": 3.316195208992576
+  },
+  {
+   "guesses": {
+    "LIPS, tuned to this speaker [tuned A]": [
+     "subscribe money from this newsletter",
+     "subscribe me from this newsletter",
+     "subscribe money from this news lady",
+     "subscribe me from this news lady",
+     "subscribe media from this newsletter"
+    ],
+    "LIPS, tuned to this speaker [flare tuned]": [
+     "unsubscribe me from this new channel",
+     "unsubscribe me from this newsletter",
+     "unsubscribe me from this new title",
+     "unsubscribe me from this new setting",
+     "unsubscribe me from this new tenant"
+    ],
+    "LIPS, tuned to this speaker [braven tuned]": [
+     "a subscribe meaning from this news lady",
+     "a subscribe meaning from this news late",
+     "subscribe meaning from this news lady",
+     "subscribe me from this news lady",
+     "subscribe meaning from this news late"
+    ]
+   },
+   "local_s": 1.4017985409882385,
+   "encode_s": 0.43263049999950454,
+   "search_s": 0.969168040988734,
+   "how": "combined",
+   "text": "unsubscribe me from this newsletter",
+   "cloud_s": 1.6418661670177244,
+   "usage": {
+    "input_tokens": 407,
+    "input_tokens_details": {
+     "cache_write_tokens": 0,
+     "cache_write_tokens_details": {
+      "ttl_12h_tokens": 0,
+      "ttl_30m_tokens": 0
+     },
+     "cached_tokens": 0
+    },
+    "output_tokens": 9,
+    "output_tokens_details": {
+     "reasoning_tokens": 0
+    },
+    "total_tokens": 416
+   },
+   "key": "g20_1",
+   "ref": "unsubscribe me from this newsletter",
+   "crop_s": 0.019887125003151596,
+   "clip_s": 4.28,
+   "skydive_s": 0.0,
+   "total_s": 3.4635518330091144
+  },
+  {
+   "guesses": {
+    "LIPS, tuned to this speaker [tuned A]": [
+     "box a video",
+     "pause the video",
+     "box the video",
+     "watch the video",
+     "pass a video"
+    ],
+    "LIPS, tuned to this speaker [flare tuned]": [
+     "box the video",
+     "box a video",
+     "blocks the video",
+     "blocks a video",
+     "to box the video"
+    ],
+    "LIPS, tuned to this speaker [braven tuned]": [
+     "box a video",
+     "pause a video",
+     "post a video",
+     "pause the video",
+     "box the video"
+    ]
+   },
+   "local_s": 0.5659234579943586,
+   "encode_s": 0.25967274999129586,
+   "search_s": 0.30625070800306275,
+   "how": "combined",
+   "text": "pause the video",
+   "cloud_s": 1.9738087080186233,
+   "usage": {
+    "input_tokens": 365,
+    "input_tokens_details": {
+     "cache_write_tokens": 0,
+     "cache_write_tokens_details": {
+      "ttl_12h_tokens": 0,
+      "ttl_30m_tokens": 0
+     },
+     "cached_tokens": 0
+    },
+    "output_tokens": 7,
+    "output_tokens_details": {
+     "reasoning_tokens": 0
+    },
+    "total_tokens": 372
+   },
+   "key": "g21_1",
+   "ref": "pause the video",
+   "crop_s": 0.011211999983061105,
+   "clip_s": 2.4,
+   "skydive_s": 0.0,
+   "total_s": 2.950944165996043
+  },
+  {
+   "guesses": {
+    "LIPS, tuned to this speaker [tuned A]": [
+     "how much choice do i have left",
+     "how much noise do i have left",
+     "how much joy do i have left",
+     "how much storage do i have left",
+     "how much drawing do i have left"
+    ],
+    "LIPS, tuned to this speaker [flare tuned]": [
+     "how much noise do i have left",
+     "how much noise do i have loved",
+     "how much nourish do i have left",
+     "how much nourish do i have loved",
+     "how much noorish do i have left"
+    ],
+    "LIPS, tuned to this speaker [braven tuned]": [
+     "how much toy should i have left",
+     "how much toy should i have loved",
+     "how much noise do i have left",
+     "how much toys do i have left",
+     "how much torch do i have left"
+    ]
+   },
+   "local_s": 0.9542405419924762,
+   "encode_s": 0.4084736249933485,
+   "search_s": 0.5457669169991277,
+   "how": "combined",
+   "text": "how much storage do i have left",
+   "cloud_s": 1.3255877500050701,
+   "usage": {
+    "input_tokens": 426,
+    "input_tokens_details": {
+     "cache_write_tokens": 0,
+     "cache_write_tokens_details": {
+      "ttl_12h_tokens": 0,
+      "ttl_30m_tokens": 0
+     },
+     "cached_tokens": 0
+    },
+    "output_tokens": 11,
+    "output_tokens_details": {
+     "reasoning_tokens": 0
+    },
+    "total_tokens": 437
+   },
+   "key": "g22_1",
+   "ref": "how much storage do i have left",
+   "crop_s": 0.01859241700731218,
+   "clip_s": 4.0,
+   "skydive_s": 0.0,
+   "total_s": 2.6984207090048584
+  },
+  {
+   "guesses": {
+    "LIPS, tuned to this speaker [tuned A]": [
+     "fill in this form with my address",
+     "fill this form with my address",
+     "filling this form with my address",
+     "fill in this volume with my address",
+     "fill in this foam with my address"
+    ],
+    "LIPS, tuned to this speaker [flare tuned]": [
+     "fill in this form with my address",
+     "feel in this form with my address",
+     "fill in each form with my address",
+     "figure in this form with my address",
+     "fill in his form with my address"
+    ],
+    "LIPS, tuned to this speaker [braven tuned]": [
+     "fill in this form with my address",
+     "feeling this form with my address",
+     "feel this form with my address",
+     "filler is formed with my address",
+     "filling this form with my address"
+    ]
+   },
+   "local_s": 1.2320442500058562,
+   "encode_s": 0.42660825001075864,
+   "search_s": 0.8054359999950975,
+   "how": "combined",
+   "text": "fill in this form with my address",
+   "cloud_s": 1.4386847089917865,
+   "usage": {
+    "input_tokens": 418,
+    "input_tokens_details": {
+     "cache_write_tokens": 0,
+     "cache_write_tokens_details": {
+      "ttl_12h_tokens": 0,
+      "ttl_30m_tokens": 0
+     },
+     "cached_tokens": 0
+    },
+    "output_tokens": 11,
+    "output_tokens_details": {
+     "reasoning_tokens": 0
+    },
+    "total_tokens": 429
+   },
+   "key": "g23_1",
+   "ref": "fill in this form with my address",
+   "crop_s": 0.019473416003165767,
+   "clip_s": 4.2,
+   "skydive_s": 0.0,
+   "total_s": 3.0902023750008083
+  },
+  {
+   "guesses": {
+    "LIPS, tuned to this speaker [tuned A]": [
+     "exploit this page as a picture",
+     "explored this page as a picture",
+     "explored this page as a big sheet",
+     "it's more than this page as a picture",
+     "it's more that this page is a picture"
+    ],
+    "LIPS, tuned to this speaker [flare tuned]": [
+     "export this page as a picture",
+     "export this page as a pitcher",
+     "export this page as a pigeon",
+     "export this page as a pleasure",
+     "export this page as a mission"
+    ],
+    "LIPS, tuned to this speaker [braven tuned]": [
+     "export this page as a picture",
+     "exmort this page as a picture",
+     "ex mort this page as a picture",
+     "excort this page as a picture"
+    ]
+   },
+   "local_s": 1.1048753749928437,
+   "encode_s": 0.4428690829954576,
+   "search_s": 0.6620062919973861,
+   "how": "combined",
+   "text": "export this page as a picture",
+   "cloud_s": 1.8107184169930406,
+   "usage": {
+    "input_tokens": 410,
+    "input_tokens_details": {
+     "cache_write_tokens": 0,
+     "cache_write_tokens_details": {
+      "ttl_12h_tokens": 0,
+      "ttl_30m_tokens": 0
+     },
+     "cached_tokens": 0
+    },
+    "output_tokens": 10,
+    "output_tokens_details": {
+     "reasoning_tokens": 0
+    },
+    "total_tokens": 420
+   },
+   "key": "g24_1",
+   "ref": "export this page as a picture",
+   "crop_s": 0.02098133400431834,
+   "clip_s": 4.48,
+   "skydive_s": 0.0,
+   "total_s": 3.3365751259902026
+  },
+  {
+   "guesses": {
+    "LIPS, tuned to this speaker [tuned A]": [
+     "that's the group that i am on my way",
+     "that's the room that i am on my way",
+     "enter the group that i am on my way",
+     "answer the group that i am on my way",
+     "there's the group that i am on my way"
+    ],
+    "LIPS, tuned to this speaker [flare tuned]": [
+     "against the group that i am on my way",
+     "next the group that i am on my way",
+     "that's the group that i am on my way",
+     "next to the group that i am on my way",
+     "guess the group that i am on my way"
+    ],
+    "LIPS, tuned to this speaker [braven tuned]": [
+     "next to the group that i am on my way",
+     "next the group that i am on my way",
+     "connect the group that i am on my way",
+     "guess the group that i am on my way",
+     "get the group that i am on my way"
+    ]
+   },
+   "local_s": 1.136079041985795,
+   "encode_s": 0.4164018750016112,
+   "search_s": 0.7196771669841837,
+   "how": "combined",
+   "text": "text the group that i am on my way",
+   "cloud_s": 1.1558384580130223,
+   "usage": {
+    "input_tokens": 456,
+    "input_tokens_details": {
+     "cache_write_tokens": 0,
+     "cache_write_tokens_details": {
+      "ttl_12h_tokens": 0,
+      "ttl_30m_tokens": 0
+     },
+     "cached_tokens": 0
+    },
+    "output_tokens": 13,
+    "output_tokens_details": {
+     "reasoning_tokens": 0
+    },
+    "total_tokens": 469
+   },
+   "key": "g25_1",
+   "ref": "text the group that i am on my way",
+   "crop_s": 0.01902183299534954,
+   "clip_s": 4.08,
+   "skydive_s": 0.0,
+   "total_s": 2.7109393329941667
+  },
+  {
+   "guesses": {
+    "LIPS, tuned to this speaker [tuned A]": [
+     "trace the cake to the event on the lunch with the design team",
+     "trace the gain to the event on the lunch with the design team",
+     "trace the cake to defend on the lunch with the design team",
+     "trace the end of the event on the lunch with the design team",
+     "trace the king's event on the lunch with the design team"
+    ],
+    "LIPS, tuned to this speaker [flare tuned]": [
+     "trend again to defend on lunch with the desire team",
+     "trend again to defend on lunch with the desired team",
+     "train again to defend on lunch with the desire team",
+     "train again to defend on lunch with the desired team",
+     "trend again to event on lunch with the desire team"
+    ],
+    "LIPS, tuned to this speaker [braven tuned]": [
+     "grace a calendar defense on lunch with a desire team",
+     "write a calendar defense on lunch with a desire team",
+     "write a calendar event on lunch with a desire team",
+     "rate a calendar event on lunch with a desire team",
+     "rate a calendar defense on lunch with a desire team"
+    ]
+   },
+   "local_s": 2.080587333010044,
+   "encode_s": 0.7302027909900062,
+   "search_s": 1.3503845420200378,
+   "how": "combined",
+   "text": "create a calendar event for lunch with the design team",
+   "cloud_s": 1.9233592910168227,
+   "usage": {
+    "input_tokens": 482,
+    "input_tokens_details": {
+     "cache_write_tokens": 0,
+     "cache_write_tokens_details": {
+      "ttl_12h_tokens": 0,
+      "ttl_30m_tokens": 0
+     },
+     "cached_tokens": 0
+    },
+    "output_tokens": 14,
+    "output_tokens_details": {
+     "reasoning_tokens": 0
+    },
+    "total_tokens": 496
+   },
+   "key": "g26_1",
+   "ref": "create a calendar event called lunch with the design team",
+   "crop_s": 0.037902458978351206,
+   "clip_s": 7.76,
+   "skydive_s": 0.0,
+   "total_s": 4.441849083005218
+  },
+  {
+   "guesses": {
+    "LIPS, tuned to this speaker [tuned A]": [
+     "search the web for best noise cancellation headphones",
+     "search the wipe for best noise cancellation headphones",
+     "search the web for the best noise cancellation headphones",
+     "search the web for best noise cancellation head phones",
+     "search the web for paste noise cancellation headphones"
+    ],
+    "LIPS, tuned to this speaker [flare tuned]": [
+     "search the web for best noise constellation and folks",
+     "search the web for best noise cancellation and folks",
+     "search the web for best noise cancellation and evolution",
+     "search the web for best noise constellation and frozen",
+     "search the web for best noise cancellation and frozen"
+    ],
+    "LIPS, tuned to this speaker [braven tuned]": [
+     "search the web for best noise cancellation headphones",
+     "search the web for best noisy isolation headphones",
+     "search the web for best noise isolation headphones",
+     "search the web for best noise desolation headphones",
+     "search the web for best noise consolation headphones"
+    ]
+   },
+   "local_s": 1.6599186250241473,
+   "encode_s": 0.5668277080112603,
+   "search_s": 1.093090917012887,
+   "how": "combined",
+   "text": "search the web for best noise cancellation headphones",
+   "cloud_s": 1.284588792012073,
+   "usage": {
+    "input_tokens": 447,
+    "input_tokens_details": {
+     "cache_write_tokens": 0,
+     "cache_write_tokens_details": {
+      "ttl_12h_tokens": 0,
+      "ttl_30m_tokens": 0
+     },
+     "cached_tokens": 0
+    },
+    "output_tokens": 12,
+    "output_tokens_details": {
+     "reasoning_tokens": 0
+    },
+    "total_tokens": 459
+   },
+   "key": "g27_1",
+   "ref": "search the web for the best noise cancelling headphones",
+   "crop_s": 0.028138041991041973,
+   "clip_s": 6.0,
+   "skydive_s": 0.0,
+   "total_s": 3.3726454590272623
+  },
+  {
+   "guesses": {
+    "LIPS, tuned to this speaker [tuned A]": [
+     "write a short note that says water the place on sunday",
+     "write a short note that says water the best on sunday",
+     "write a short note these days watering the plants on sunday",
+     "write a short note these days warning the past on sunday",
+     "write a short note that says warning the past on sunday"
+    ],
+    "LIPS, tuned to this speaker [flare tuned]": [
+     "quiet a short note that says water the best on sunday",
+     "quick a short note that says water the best on sunday",
+     "quiet a short note that says water the past on sunday",
+     "quick a short note that says water the past on sunday",
+     "write a short note that says water the best on sunday"
+    ],
+    "LIPS, tuned to this speaker [braven tuned]": [
+     "write a short note this is water the past on sunday",
+     "write a short note this is water the best on sunday",
+     "write a short note this is water the plants on sunday",
+     "write a jog note this is water the past on sunday",
+     "write a short note this is water the place on sunday"
+    ]
+   },
+   "local_s": 1.6851296669919975,
+   "encode_s": 0.6790168749867007,
+   "search_s": 1.0061127920052968,
+   "how": "combined",
+   "text": "write a short note that says water the plants on sunday",
+   "cloud_s": 1.5050354580162093,
+   "usage": {
+    "input_tokens": 484,
+    "input_tokens_details": {
+     "cache_write_tokens": 0,
+     "cache_write_tokens_details": {
+      "ttl_12h_tokens": 0,
+      "ttl_30m_tokens": 0
+     },
+     "cached_tokens": 0
+    },
+    "output_tokens": 15,
+    "output_tokens_details": {
+     "reasoning_tokens": 0
+    },
+    "total_tokens": 499
+   },
+   "key": "g28_1",
+   "ref": "write a short note that says water the plants on sunday",
+   "crop_s": 0.03426695798407309,
+   "clip_s": 7.36,
+   "skydive_s": 0.0,
+   "total_s": 3.62443208299228
+  },
+  {
+   "guesses": {
+    "LIPS, tuned to this speaker [tuned A]": [
+     "build a common day this is exactly what i need",
+     "build a common day this is exactly what i needed",
+     "build a common day is this exactly what i need",
+     "build the common day this is exactly what i need",
+     "build a common day this is exactly what they need"
+    ],
+    "LIPS, tuned to this speaker [flare tuned]": [
+     "build a common dialect is exactly what i need",
+     "build a common dialect is exactly what i needed",
+     "build a common day list is exactly what i needed",
+     "build a common day list is exactly what i need",
+     "build a common delay since i started when i needed"
+    ],
+    "LIPS, tuned to this speaker [braven tuned]": [
+     "build a common saying this is exactly what i need",
+     "build a common day this is exactly what i need",
+     "build a common say this is exactly what i need",
+     "build a common saying this is exactly what i needed",
+     "build a common day this is exactly what i needed"
+    ]
+   },
+   "local_s": 1.237479458010057,
+   "encode_s": 0.5081769160169642,
+   "search_s": 0.7293025419930927,
+   "how": "combined",
+   "text": "put a comment saying this is exactly what i need",
+   "cloud_s": 2.5926642499980517,
+   "usage": {
+    "input_tokens": 467,
+    "input_tokens_details": {
+     "cache_write_tokens": 0,
+     "cache_write_tokens_details": {
+      "ttl_12h_tokens": 0,
+      "ttl_30m_tokens": 0
+     },
+     "cached_tokens": 0
+    },
+    "output_tokens": 47,
+    "output_tokens_details": {
+     "reasoning_tokens": 31
+    },
+    "total_tokens": 514
+   },
+   "key": "g29_1",
+   "ref": "post a comment saying this is exactly what i needed",
+   "crop_s": 0.025335040991194546,
+   "clip_s": 5.4,
+   "skydive_s": 0.0,
+   "total_s": 4.255478748999304
+  },
+  {
+   "guesses": {
+    "LIPS, tuned to this speaker [tuned A]": [
+     "find the file i downloaded yesterday",
+     "find the file i carried yesterday",
+     "find the file i downloaded this tonight",
+     "find the file i counted yesterday",
+     "find the file i downloaded last night"
+    ],
+    "LIPS, tuned to this speaker [flare tuned]": [
+     "find the file i downloaded this sunday",
+     "find the file i downloaded this again",
+     "find the file i downloaded this time",
+     "find the file i downloaded yesterday",
+     "find the file i downloaded this sunlight"
+    ],
+    "LIPS, tuned to this speaker [braven tuned]": [
+     "find the file i downloaded this sunday",
+     "find the foile i downloaded this sunday",
+     "find the foal i downloaded this sunday",
+     "find the final i downloaded this sunday"
+    ]
+   },
+   "local_s": 1.4188251249725,
+   "encode_s": 0.4873234999831766,
+   "search_s": 0.9315016249893233,
+   "how": "combined",
+   "text": "find the file i downloaded this sunday",
+   "cloud_s": 1.4380822499806527,
+   "usage": {
+    "input_tokens": 414,
+    "input_tokens_details": {
+     "cache_write_tokens": 0,
+     "cache_write_tokens_details": {
+      "ttl_12h_tokens": 0,
+      "ttl_30m_tokens": 0
+     },
+     "cached_tokens": 0
+    },
+    "output_tokens": 11,
+    "output_tokens_details": {
+     "reasoning_tokens": 0
+    },
+    "total_tokens": 425
+   },
+   "key": "g2_1",
+   "ref": "find the file i downloaded yesterday",
+   "crop_s": 0.023854041995946318,
+   "clip_s": 5.12,
+   "skydive_s": 0.0,
+   "total_s": 3.280761416949099
+  },
+  {
+   "guesses": {
+    "LIPS, tuned to this speaker [tuned A]": [
+     "name this document plan for the spring ship",
+     "name this document planned for the spring ship",
+     "name this document planned for the spring shipped",
+     "name this document plan for the spring shipped",
+     "name this document planned for a spring ship"
+    ],
+    "LIPS, tuned to this speaker [flare tuned]": [
+     "name a document plan for it to be to ship",
+     "name a document plan for the spring to ship",
+     "name a document plan for it to be shipped",
+     "name the document plan for the spring to ship",
+     "name the document plan for it to be to ship"
+    ],
+    "LIPS, tuned to this speaker [braven tuned]": [
+     "name a termined plan for the spring ship",
+     "name this coined plan for the spring ship",
+     "name this urban plan for the spring ship",
+     "name a termined plan for a spring ship",
+     "name the termined plan for the spring ship"
+    ]
+   },
+   "local_s": 1.5257131250109524,
+   "encode_s": 0.628962250018958,
+   "search_s": 0.8967508749919944,
+   "how": "combined",
+   "text": "name this document plan for the spring trip",
+   "cloud_s": 1.7386811669857707,
+   "usage": {
+    "input_tokens": 449,
+    "input_tokens_details": {
+     "cache_write_tokens": 0,
+     "cache_write_tokens_details": {
+      "ttl_12h_tokens": 0,
+      "ttl_30m_tokens": 0
+     },
+     "cached_tokens": 0
+    },
+    "output_tokens": 22,
+    "output_tokens_details": {
+     "reasoning_tokens": 8
+    },
+    "total_tokens": 471
+   },
+   "key": "g30_1",
+   "ref": "name this document plan for the spring trip",
+   "crop_s": 0.03221987499273382,
+   "clip_s": 6.92,
+   "skydive_s": 0.0,
+   "total_s": 3.6966141669894568
+  },
+  {
+   "guesses": {
+    "LIPS, tuned to this speaker [tuned A]": [
+     "i will be working from home on thursday",
+     "i will be working from home another day",
+     "i will be working from home on their day",
+     "i will be working from home on sunday",
+     "i will be working from home on monday"
+    ],
+    "LIPS, tuned to this speaker [flare tuned]": [
+     "i will be working from home on thursday",
+     "i will be working from hope on thursday",
+     "i will be walking from home on thursday",
+     "i will be working from room on thursday",
+     "i will be working from home on a thursday"
+    ],
+    "LIPS, tuned to this speaker [braven tuned]": [
+     "i will be working from home on thursday",
+     "i will be work from home on thursday",
+     "i will be walking from home on thursday",
+     "i will be working from home on a thursday"
+    ]
+   },
+   "local_s": 1.34650404099375,
+   "encode_s": 0.44077374998596497,
+   "search_s": 0.9057302910077851,
+   "how": "combined",
+   "text": "i will be working from home on thursday",
+   "cloud_s": 1.44256337499246,
+   "usage": {
+    "input_tokens": 443,
+    "input_tokens_details": {
+     "cache_write_tokens": 0,
+     "cache_write_tokens_details": {
+      "ttl_12h_tokens": 0,
+      "ttl_30m_tokens": 0
+     },
+     "cached_tokens": 0
+    },
+    "output_tokens": 13,
+    "output_tokens_details": {
+     "reasoning_tokens": 0
+    },
+    "total_tokens": 456
+   },
+   "key": "g31_1",
+   "ref": "i will be working from home on thursday",
+   "crop_s": 0.020766833011293784,
+   "clip_s": 4.48,
+   "skydive_s": 0.0,
+   "total_s": 3.209834248997504
+  },
+  {
+   "guesses": {
+    "LIPS, tuned to this speaker [tuned A]": [
+     "we have our pair here",
+     "we have our opinion here",
+     "we have our appeal here",
+     "we have our partner here",
+     "we have our up here"
+    ],
+    "LIPS, tuned to this speaker [flare tuned]": [
+     "we have our law appear here",
+     "we have our core appear here",
+     "we have our law appeared here",
+     "we have our corner up here here",
+     "we have our core up here here"
+    ],
+    "LIPS, tuned to this speaker [braven tuned]": [
+     "could we have arrow up near here",
+     "could we have an arrow up near here",
+     "could we have an oracle up near here",
+     "could we have an article up near here",
+     "could we have arrow up here here"
+    ]
+   },
+   "local_s": 1.1612725000013597,
+   "encode_s": 0.47272170800715685,
+   "search_s": 0.6885507919942029,
+   "how": "combined",
+   "text": "could we have an arrow up here",
+   "cloud_s": 1.8620259579911362,
+   "usage": {
+    "input_tokens": 414,
+    "input_tokens_details": {
+     "cache_write_tokens": 0,
+     "cache_write_tokens_details": {
+      "ttl_12h_tokens": 0,
+      "ttl_30m_tokens": 0
+     },
+     "cached_tokens": 0
+    },
+    "output_tokens": 33,
+    "output_tokens_details": {
+     "reasoning_tokens": 20
+    },
+    "total_tokens": 447
+   },
+   "key": "g32_1",
+   "ref": "could we have our call a bit earlier",
+   "crop_s": 0.02200383401941508,
+   "clip_s": 4.8,
+   "skydive_s": 0.0,
+   "total_s": 3.445302292011911
+  },
+  {
+   "guesses": {
+    "LIPS, tuned to this speaker [tuned A]": [
+     "happy birthday i hope you have a wonderful day",
+     "happy birthday i hope to have a wonderful day",
+     "happy birthday i hope you have a wonderful time",
+     "a happy birthday i hope you have a wonderful day",
+     "happy birthday i hope you have a beautiful day"
+    ],
+    "LIPS, tuned to this speaker [flare tuned]": [
+     "happy birthday i hope you have a wonderful day",
+     "happy morning i hope you have a wonderful day",
+     "happy birthday i hope to have a wonderful day",
+     "happy birthday i hope you have a watchful day",
+     "happy book i hope you have a wonderful day"
+    ],
+    "LIPS, tuned to this speaker [braven tuned]": [
+     "happy morning i hope you have a wonderful day",
+     "happy birthday i hope you have a wonderful day",
+     "happy book i hope you have a wonderful day",
+     "happy boy i hope you have a wonderful day",
+     "happy boyday i hope you have a wonderful day"
+    ]
+   },
+   "local_s": 1.3783584590128157,
+   "encode_s": 0.48004987501190044,
+   "search_s": 0.8983085840009153,
+   "how": "combined",
+   "text": "happy birthday i hope you have a wonderful day",
+   "cloud_s": 1.4295176659943536,
+   "usage": {
+    "input_tokens": 457,
+    "input_tokens_details": {
+     "cache_write_tokens": 0,
+     "cache_write_tokens_details": {
+      "ttl_12h_tokens": 0,
+      "ttl_30m_tokens": 0
+     },
+     "cached_tokens": 0
+    },
+    "output_tokens": 13,
+    "output_tokens_details": {
+     "reasoning_tokens": 0
+    },
+    "total_tokens": 470
+   },
+   "key": "g33_1",
+   "ref": "happy birthday i hope you have a wonderful day",
+   "crop_s": 0.02185858300072141,
+   "clip_s": 4.72,
+   "skydive_s": 0.0,
+   "total_s": 3.2297347080078906
+  },
+  {
+   "guesses": {
+    "LIPS, tuned to this speaker [tuned A]": [
+     "the page should arrive by the end of the week",
+     "the package should arrive by the end of the week",
+     "the patient should arrive by the end of the week",
+     "the pain should arrive by the end of the week",
+     "the bank should arrive by the end of the week"
+    ],
+    "LIPS, tuned to this speaker [flare tuned]": [
+     "the package should arrive by the end of a week",
+     "the package should arrive by the end of the week",
+     "the packet should arrive by the end of a week",
+     "the packet should arrive by the end of the week",
+     "the baggage should arrive by the end of a week"
+    ],
+    "LIPS, tuned to this speaker [braven tuned]": [
+     "the package should arrive by the end of the week",
+     "the package should arrive by the end of a week",
+     "the pain should arrive by the end of the week",
+     "the bank should arrive by the end of the week",
+     "the baggage should arrive by the end of the week"
+    ]
+   },
+   "local_s": 1.3653151670005172,
+   "encode_s": 0.4508450000139419,
+   "search_s": 0.9144701669865754,
+   "how": "combined",
+   "text": "the package should arrive by the end of the week",
+   "cloud_s": 1.5693057909957133,
+   "usage": {
+    "input_tokens": 469,
+    "input_tokens_details": {
+     "cache_write_tokens": 0,
+     "cache_write_tokens_details": {
+      "ttl_12h_tokens": 0,
+      "ttl_30m_tokens": 0
+     },
+     "cached_tokens": 0
+    },
+    "output_tokens": 14,
+    "output_tokens_details": {
+     "reasoning_tokens": 0
+    },
+    "total_tokens": 483
+   },
+   "key": "g34_1",
+   "ref": "the package should arrive by the end of the week",
+   "crop_s": 0.019857166975270957,
+   "clip_s": 4.44,
+   "skydive_s": 0.0,
+   "total_s": 3.3544781249715014
+  },
+  {
+   "guesses": {
+    "LIPS, tuned to this speaker [tuned A]": [
+     "i am not sure yet but i will let you know soon",
+     "i am not sure yet but i will let you know",
+     "i am not sure yet but i will let you know too",
+     "i am not sure yet but i will let you go",
+     "i am not sure that but i will let you know soon"
+    ],
+    "LIPS, tuned to this speaker [flare tuned]": [
+     "i am not sure yet but i will let you note",
+     "i am not sure yet but i will let you know",
+     "i am not sure yet but i will let you go",
+     "i am not sure yet but i will let you close",
+     "i am not sure yet but i will let you know too"
+    ],
+    "LIPS, tuned to this speaker [braven tuned]": [
+     "i am not sure yet but i will let you know too",
+     "i am not sure yet but i will let you know to",
+     "i am not sure yet but i will get you close",
+     "i am not sure yet but i will let you know soon",
+     "i am not sure yet but i will get you close to"
+    ]
+   },
+   "local_s": 1.3708836669975426,
+   "encode_s": 0.5716153749963269,
+   "search_s": 0.7992682920012157,
+   "how": "combined",
+   "text": "i am not sure yet but i will let you know soon",
+   "cloud_s": 1.6882332499953918,
+   "usage": {
+    "input_tokens": 492,
+    "input_tokens_details": {
+     "cache_write_tokens": 0,
+     "cache_write_tokens_details": {
+      "ttl_12h_tokens": 0,
+      "ttl_30m_tokens": 0
+     },
+     "cached_tokens": 0
+    },
+    "output_tokens": 16,
+    "output_tokens_details": {
+     "reasoning_tokens": 0
+    },
+    "total_tokens": 508
+   },
+   "key": "g35_1",
+   "ref": "i am not sure yet but i will let you know soon",
+   "crop_s": 0.027460999990580603,
+   "clip_s": 5.96,
+   "skydive_s": 0.0,
+   "total_s": 3.486577916983515
+  },
+  {
+   "guesses": {
+    "LIPS, tuned to this speaker [tuned A]": [
+     "please remember to lock the door when you leave",
+     "remember to lock the door when you leave",
+     "please remember to lock the store when you leave",
+     "remember to lock the store when you leave",
+     "please remember to knock the door when you leave"
+    ],
+    "LIPS, tuned to this speaker [flare tuned]": [
+     "please remember to knock the door when you leave",
+     "please remember to lock the door when you leave",
+     "please remember to lock the store when you leave",
+     "please remember to lock in the door when you leave",
+     "please remember to klock the door when you leave"
+    ],
+    "LIPS, tuned to this speaker [braven tuned]": [
+     "please remember to knock the door when you leave",
+     "please remember to lock the door when you leave",
+     "please remember to knock the door while you leave",
+     "please remember to knock the door while you live",
+     "please remember to lock the door while you leave"
+    ]
+   },
+   "local_s": 1.3460060840006918,
+   "encode_s": 0.5485971250163857,
+   "search_s": 0.7974089589843061,
+   "how": "combined",
+   "text": "please remember to lock the door when you leave",
+   "cloud_s": 1.6678820420056581,
+   "usage": {
+    "input_tokens": 454,
+    "input_tokens_details": {
+     "cache_write_tokens": 0,
+     "cache_write_tokens_details": {
+      "ttl_12h_tokens": 0,
+      "ttl_30m_tokens": 0
+     },
+     "cached_tokens": 0
+    },
+    "output_tokens": 13,
+    "output_tokens_details": {
+     "reasoning_tokens": 0
+    },
+    "total_tokens": 467
+   },
+   "key": "g36_1",
+   "ref": "please remember to lock the door when you leave",
+   "crop_s": 0.025513083004625514,
+   "clip_s": 5.48,
+   "skydive_s": 0.0,
+   "total_s": 3.4394012090109753
+  },
+  {
+   "guesses": {
+    "LIPS, tuned to this speaker [tuned A]": [
+     "it was right to meet you at the conference",
+     "it was read to meet you at the conference",
+     "it was read to me you at the conference",
+     "it was right to meet you at a conference",
+     "it was written to meet you at the conference"
+    ],
+    "LIPS, tuned to this speaker [flare tuned]": [
+     "it was great to meet you at a convert",
+     "it was great to meet you at the convert",
+     "it was great to meet you at a comfort",
+     "it was right to meet you at a convert",
+     "it was right to meet you at the convert"
+    ],
+    "LIPS, tuned to this speaker [braven tuned]": [
+     "it was right to meet you at the comfort",
+     "it was right to meet you at her voice",
+     "it was great to meet you at the comfort",
+     "it was great to meet you at her voice",
+     "it was right to meet you at a voice"
+    ]
+   },
+   "local_s": 1.2136230830219574,
+   "encode_s": 0.4467141250206623,
+   "search_s": 0.7669089580012951,
+   "how": "combined",
+   "text": "it was great to meet you at the conference",
+   "cloud_s": 2.126200875005452,
+   "usage": {
+    "input_tokens": 454,
+    "input_tokens_details": {
+     "cache_write_tokens": 0,
+     "cache_write_tokens_details": {
+      "ttl_12h_tokens": 0,
+      "ttl_30m_tokens": 0
+     },
+     "cached_tokens": 0
+    },
+    "output_tokens": 13,
+    "output_tokens_details": {
+     "reasoning_tokens": 0
+    },
+    "total_tokens": 467
+   },
+   "key": "g37_1",
+   "ref": "it was great to meet you at the conference",
+   "crop_s": 0.01926783300586976,
+   "clip_s": 4.24,
+   "skydive_s": 0.0,
+   "total_s": 3.759091791033279
+  },
+  {
+   "guesses": {
+    "LIPS, tuned to this speaker [tuned A]": [
+     "wear almost out of coffee cake",
+     "wear almost an ounce of coffee cake",
+     "wear almost hours of coffee in",
+     "wear almost ounce of coffee cake",
+     "wear almost hours of coffee cake"
+    ],
+    "LIPS, tuned to this speaker [flare tuned]": [
+     "one almost out of coffee there",
+     "one almost count of coffee there",
+     "one almost out of coffee again",
+     "one almost house of coffee there",
+     "one and almost out of coffee there"
+    ],
+    "LIPS, tuned to this speaker [braven tuned]": [
+     "wear almost out of coffee line",
+     "wear almost out of coffee lake",
+     "wear almost out of coffee cake",
+     "wear almost out of coffee high",
+     "wear almost out of coffee hit"
+    ]
+   },
+   "local_s": 1.1352503329981118,
+   "encode_s": 0.4597238330170512,
+   "search_s": 0.6755264999810606,
+   "how": "combined",
+   "text": "we're almost out of coffee cake",
+   "cloud_s": 1.830961458006641,
+   "usage": {
+    "input_tokens": 411,
+    "input_tokens_details": {
+     "cache_write_tokens": 0,
+     "cache_write_tokens_details": {
+      "ttl_12h_tokens": 0,
+      "ttl_30m_tokens": 0
+     },
+     "cached_tokens": 0
+    },
+    "output_tokens": 11,
+    "output_tokens_details": {
+     "reasoning_tokens": 0
+    },
+    "total_tokens": 422
+   },
+   "key": "g38_1",
+   "ref": "we are almost out of coffee again",
+   "crop_s": 0.02035216600052081,
+   "clip_s": 4.36,
+   "skydive_s": 0.0,
+   "total_s": 3.3865639570052735
+  },
+  {
+   "guesses": {
+    "LIPS, tuned to this speaker [tuned A]": [
+     "i have attached the report to us for",
+     "i have attached the report to ask for",
+     "i have attached the report to last fall",
+     "i have attached the report to s4",
+     "i have attached the report to isaf"
+    ],
+    "LIPS, tuned to this speaker [flare tuned]": [
+     "i have attached the report to last fall",
+     "i have attached a report to last fall",
+     "i have attached the report to the last fall",
+     "i have attached a report to the last fall",
+     "i have attached the report to the highest fall"
+    ],
+    "LIPS, tuned to this speaker [braven tuned]": [
+     "i have attached the report to ask for",
+     "if attached the report to ask for",
+     "i have attached the report you asked for",
+     "i have attached the report you ask for",
+     "i have detached the report to ask for"
+    ]
+   },
+   "local_s": 1.3350611670175567,
+   "encode_s": 0.5408256670052651,
+   "search_s": 0.7942355000122916,
+   "how": "combined",
+   "text": "i have attached the report you asked for",
+   "cloud_s": 1.6691788749885745,
+   "usage": {
+    "input_tokens": 441,
+    "input_tokens_details": {
+     "cache_write_tokens": 0,
+     "cache_write_tokens_details": {
+      "ttl_12h_tokens": 0,
+      "ttl_30m_tokens": 0
+     },
+     "cached_tokens": 0
+    },
+    "output_tokens": 12,
+    "output_tokens_details": {
+     "reasoning_tokens": 0
+    },
+    "total_tokens": 453
+   },
+   "key": "g39_1",
+   "ref": "i have attached the report you asked for",
+   "crop_s": 0.02477954200003296,
+   "clip_s": 5.52,
+   "skydive_s": 0.0,
+   "total_s": 3.429019584006164
+  },
+  {
+   "guesses": {
+    "LIPS, tuned to this speaker [tuned A]": [
+     "make this window full screen",
+     "make this window for screen",
+     "make this video for screen",
+     "make this video for screens",
+     "make this window for screens"
+    ],
+    "LIPS, tuned to this speaker [flare tuned]": [
+     "make this video full screen",
+     "make this video forward to read",
+     "make this video forward screen",
+     "make this video for screen",
+     "make this one full screen"
+    ],
+    "LIPS, tuned to this speaker [braven tuned]": [
+     "make this video for screen",
+     "make this video fortune in",
+     "make this window for screen",
+     "make this window fortune in",
+     "make this widow for screen"
+    ]
+   },
+   "local_s": 0.9740131250000559,
+   "encode_s": 0.3626309579994995,
+   "search_s": 0.6113821670005564,
+   "how": "combined",
+   "text": "make this video full screen",
+   "cloud_s": 1.596493625023868,
+   "usage": {
+    "input_tokens": 395,
+    "input_tokens_details": {
+     "cache_write_tokens": 0,
+     "cache_write_tokens_details": {
+      "ttl_12h_tokens": 0,
+      "ttl_30m_tokens": 0
+     },
+     "cached_tokens": 0
+    },
+    "output_tokens": 9,
+    "output_tokens_details": {
+     "reasoning_tokens": 0
+    },
+    "total_tokens": 404
+   },
+   "key": "g3_1",
+   "ref": "make this window full screen",
+   "crop_s": 0.015698583010816947,
+   "clip_s": 3.36,
+   "skydive_s": 0.0,
+   "total_s": 2.9862053330347407
+  },
+  {
+   "guesses": {
+    "LIPS, tuned to this speaker [tuned A]": [
+     "do you want to ramp in after work",
+     "do you want to remedy after work",
+     "do you want to ramble in after work",
+     "do you want to cramp in after work",
+     "do you want to ramp in afterward"
+    ],
+    "LIPS, tuned to this speaker [flare tuned]": [
+     "do you want to grab a kid afterward",
+     "do you want to grab a king afterward",
+     "do you want to grab a thing afterward",
+     "do you want to grab a key afterward",
+     "do you want to grab the king afterward"
+    ],
+    "LIPS, tuned to this speaker [braven tuned]": [
+     "do you want to grab skin after work",
+     "do you want to grabs in after work",
+     "do you want to wraps in after work",
+     "do you want to wrap sin after work",
+     "do you want to grab sin after work"
+    ]
+   },
+   "local_s": 1.1957512500230223,
+   "encode_s": 0.4250027500092983,
+   "search_s": 0.770748500013724,
+   "how": "combined",
+   "text": "do you want to grab a drink after work",
+   "cloud_s": 2.041205624991562,
+   "usage": {
+    "input_tokens": 439,
+    "input_tokens_details": {
+     "cache_write_tokens": 0,
+     "cache_write_tokens_details": {
+      "ttl_12h_tokens": 0,
+      "ttl_30m_tokens": 0
+     },
+     "cached_tokens": 0
+    },
+    "output_tokens": 30,
+    "output_tokens_details": {
+     "reasoning_tokens": 15
+    },
+    "total_tokens": 469
+   },
+   "key": "g40_1",
+   "ref": "do you want to grab dinner after work",
+   "crop_s": 0.020705959002953023,
+   "clip_s": 4.48,
+   "skydive_s": 0.0,
+   "total_s": 3.6576628340175374
+  },
+  {
+   "guesses": {
+    "LIPS, tuned to this speaker [tuned A]": [
+     "turn off verification for an hour",
+     "turn off verifications for an hour",
+     "turn off verification for the hour",
+     "turn off verifications for now",
+     "turned off verification for an hour"
+    ],
+    "LIPS, tuned to this speaker [flare tuned]": [
+     "turn off notifications for an hour",
+     "turn off notifications for an error",
+     "send off notifications for an hour",
+     "turn off notifications for error",
+     "turn off notifications for an horror"
+    ],
+    "LIPS, tuned to this speaker [braven tuned]": [
+     "turn off notifications for a cowel",
+     "turn off notifications for an hour",
+     "turn off notifications for a hour",
+     "turn off notifications for a cow",
+     "turn off notifications for a cowl"
+    ]
+   },
+   "local_s": 1.1730324589880183,
+   "encode_s": 0.3907120839867275,
+   "search_s": 0.7823203750012908,
+   "how": "combined",
+   "text": "turn off notifications for an hour",
+   "cloud_s": 1.226972458011005,
+   "usage": {
+    "input_tokens": 411,
+    "input_tokens_details": {
+     "cache_write_tokens": 0,
+     "cache_write_tokens_details": {
+      "ttl_12h_tokens": 0,
+      "ttl_30m_tokens": 0
+     },
+     "cached_tokens": 0
+    },
+    "output_tokens": 10,
+    "output_tokens_details": {
+     "reasoning_tokens": 0
+    },
+    "total_tokens": 421
+   },
+   "key": "g4_1",
+   "ref": "turn off notifications for an hour",
+   "crop_s": 0.018857916991692036,
+   "clip_s": 4.08,
+   "skydive_s": 0.0,
+   "total_s": 2.8188628339907154
+  },
+  {
+   "guesses": {
+    "LIPS, tuned to this speaker [tuned A]": [
+     "show me my unready emails",
+     "show me my unreaded emails",
+     "show me what i read in the post",
+     "show me my unregulated spouse",
+     "show me my hurried emails"
+    ],
+    "LIPS, tuned to this speaker [flare tuned]": [
+     "show me my correct emails",
+     "show me my great emails",
+     "show me my ready emails",
+     "show me my quick emails",
+     "show me my already emails"
+    ],
+    "LIPS, tuned to this speaker [braven tuned]": [
+     "show me my read emails",
+     "show me my a read in the mails",
+     "show me my a read emails",
+     "show me my correct emails",
+     "show me my accret emails"
+    ]
+   },
+   "local_s": 1.1266961669898592,
+   "encode_s": 0.37694266700418666,
+   "search_s": 0.7497534999856725,
+   "how": "combined",
+   "text": "show me my unread emails",
+   "cloud_s": 1.9657470420061145,
+   "usage": {
+    "input_tokens": 405,
+    "input_tokens_details": {
+     "cache_write_tokens": 0,
+     "cache_write_tokens_details": {
+      "ttl_12h_tokens": 0,
+      "ttl_30m_tokens": 0
+     },
+     "cached_tokens": 0
+    },
+    "output_tokens": 9,
+    "output_tokens_details": {
+     "reasoning_tokens": 0
+    },
+    "total_tokens": 414
+   },
+   "key": "g5_1",
+   "ref": "show me my unread emails",
+   "crop_s": 0.016789459012215957,
+   "clip_s": 3.64,
+   "skydive_s": 0.0,
+   "total_s": 3.5092326680081896
+  },
+  {
+   "guesses": {
+    "LIPS, tuned to this speaker [tuned A]": [
+     "zoom out so i can see the home page",
+     "zoom out so i can see the homepage",
+     "zoom out so i can see the whole page",
+     "to zoom out so i can see the home page",
+     "to zoom out so i can see the homepage"
+    ],
+    "LIPS, tuned to this speaker [flare tuned]": [
+     "zoom out so i can see the home page",
+     "zoom out so i can see the homepage",
+     "zoom out so i can see the whole page",
+     "zoom out to i can see the home page",
+     "zoom out so i can see the own page"
+    ],
+    "LIPS, tuned to this speaker [braven tuned]": [
+     "zoom out so i can see the whole page",
+     "zoom out so i can see the homepage",
+     "zoom out so i can see the old page",
+     "zoom out so i can see a whole page",
+     "zoom out so i can see the home page"
+    ]
+   },
+   "local_s": 1.2430202499963343,
+   "encode_s": 0.42870449999463744,
+   "search_s": 0.8143157500016969,
+   "how": "combined",
+   "text": "zoom out so i can see the whole page",
+   "cloud_s": 1.4545171249774285,
+   "usage": {
+    "input_tokens": 452,
+    "input_tokens_details": {
+     "cache_write_tokens": 0,
+     "cache_write_tokens_details": {
+      "ttl_12h_tokens": 0,
+      "ttl_30m_tokens": 0
+     },
+     "cached_tokens": 0
+    },
+    "output_tokens": 13,
+    "output_tokens_details": {
+     "reasoning_tokens": 0
+    },
+    "total_tokens": 465
+   },
+   "key": "g6_1",
+   "ref": "zoom out so i can see the whole page",
+   "crop_s": 0.02090508400578983,
+   "clip_s": 4.44,
+   "skydive_s": 0.0,
+   "total_s": 3.1184424589795525
+  },
+  {
+   "guesses": {
+    "LIPS, tuned to this speaker [tuned A]": [
+     "highlight the first sentence",
+     "highlight the first second",
+     "highlight the first set",
+     "highlight the first setting",
+     "highlight the verse second"
+    ],
+    "LIPS, tuned to this speaker [flare tuned]": [
+     "highlight the first sentence",
+     "highlight the first second",
+     "highlight the first section",
+     "highlight the first sentent",
+     "highlight the first secret"
+    ],
+    "LIPS, tuned to this speaker [braven tuned]": [
+     "highlight the first settings",
+     "highlight the first sentence",
+     "highlight the first setting",
+     "highlight the first sendence",
+     "highlight the verse settings"
+    ]
+   },
+   "local_s": 1.0378875409951434,
+   "encode_s": 0.3934284159913659,
+   "search_s": 0.6444591250037774,
+   "how": "combined",
+   "text": "highlight the first sentence",
+   "cloud_s": 1.5759452499914914,
+   "usage": {
+    "input_tokens": 380,
+    "input_tokens_details": {
+     "cache_write_tokens": 0,
+     "cache_write_tokens_details": {
+      "ttl_12h_tokens": 0,
+      "ttl_30m_tokens": 0
+     },
+     "cached_tokens": 0
+    },
+    "output_tokens": 8,
+    "output_tokens_details": {
+     "reasoning_tokens": 0
+    },
+    "total_tokens": 388
+   },
+   "key": "g7_1",
+   "ref": "highlight the first sentence",
+   "crop_s": 0.01733366699772887,
+   "clip_s": 3.76,
+   "skydive_s": 0.0,
+   "total_s": 3.0311664579843636
+  },
+  {
+   "guesses": {
+    "LIPS, tuned to this speaker [tuned A]": [
+     "pass in a new document",
+     "paste it into a new document",
+     "pass it into a new document",
+     "place it into a new document",
+     "place it in a new document"
+    ],
+    "LIPS, tuned to this speaker [flare tuned]": [
+     "makes it clearly new document",
+     "makes it into a new document",
+     "makes it clear a new document",
+     "makes a clearly new document",
+     "makes it clearly new documents"
+    ],
+    "LIPS, tuned to this speaker [braven tuned]": [
+     "mix into a new document",
+     "mix in the new document",
+     "mix it into a new document",
+     "amaze into a new document",
+     "mix in a new document"
+    ]
+   },
+   "local_s": 1.0852434170083143,
+   "encode_s": 0.3898188340244815,
+   "search_s": 0.6954245829838328,
+   "how": "combined",
+   "text": "paste it into a new document",
+   "cloud_s": 1.824578667001333,
+   "usage": {
+    "input_tokens": 401,
+    "input_tokens_details": {
+     "cache_write_tokens": 0,
+     "cache_write_tokens_details": {
+      "ttl_12h_tokens": 0,
+      "ttl_30m_tokens": 0
+     },
+     "cached_tokens": 0
+    },
+    "output_tokens": 10,
+    "output_tokens_details": {
+     "reasoning_tokens": 0
+    },
+    "total_tokens": 411
+   },
+   "key": "g8_1",
+   "ref": "paste it into a new document",
+   "crop_s": 0.0170693330001086,
+   "clip_s": 3.68,
+   "skydive_s": 0.0,
+   "total_s": 3.326891417009756
+  },
+  {
+   "guesses": {
+    "LIPS, tuned to this speaker [tuned A]": [
+     "search the page for the word reflex",
+     "search the page for the word revised",
+     "turn the page for the word revised",
+     "search the page for the word refined",
+     "turn the page for the word refined"
+    ],
+    "LIPS, tuned to this speaker [flare tuned]": [
+     "search this page for the word refund",
+     "search this page for the world refund",
+     "search this page for the world to refund",
+     "search this page for the world reflector",
+     "search this page for the world refunded"
+    ],
+    "LIPS, tuned to this speaker [braven tuned]": [
+     "search the pace for the word we find",
+     "search the page for the word we find",
+     "search the pace for the word refund",
+     "search the page for the word refund",
+     "chart the pace for the word we find"
+    ]
+   },
+   "local_s": 1.2690082500048447,
+   "encode_s": 0.445369541994296,
+   "search_s": 0.8236387080105487,
+   "how": "combined",
+   "text": "search the page for the word refund",
+   "cloud_s": 1.5079217089805752,
+   "usage": {
+    "input_tokens": 428,
+    "input_tokens_details": {
+     "cache_write_tokens": 0,
+     "cache_write_tokens_details": {
+      "ttl_12h_tokens": 0,
+      "ttl_30m_tokens": 0
+     },
+     "cached_tokens": 0
+    },
+    "output_tokens": 11,
+    "output_tokens_details": {
+     "reasoning_tokens": 0
+    },
+    "total_tokens": 439
+   },
+   "key": "g9_1",
+   "ref": "search this page for the word refund",
+   "crop_s": 0.020908125006826594,
+   "clip_s": 4.68,
+   "skydive_s": 0.0,
+   "total_s": 3.1978380839922464
+  }
+ ]
+}

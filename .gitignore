@@ -1,0 +1,43 @@
+# Recordings of your face, tuned readers and logs: everything SkySilent writes about you lives in data/
+data/
+
+# Model weights are downloaded by ./setup.sh from their original sources, never committed
+models/
+*.pt
+*.pth
+*.ckpt
+*.safetensors
+*.task
+*.part
+
+# Keys
+.env
+.env.*
+!.env.example
+*.pem
+*.key
+
+# Video, sound and cached crops, wherever they turn up
+*.mp4
+*.mov
+*.wav
+*.npz
+
+# Logos belong to their owners: put your own into skysilent/logos, they stay out of the repository
+skysilent/logos/*
+!skysilent/logos/README.md
+
+# Python and tools
+.venv/
+__pycache__/
+*.pyc
+build/
+dist/
+*.egg-info/
+*.log
+
+# macOS and editors
+.DS_Store
+.vscode/
+.idea/
+.claude/

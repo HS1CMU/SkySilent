@@ -1,0 +1,1574 @@
+{
+ "session": "free2",
+ "readers": [
+  "flare"
+ ],
+ "calib": "calib2+more",
+ "model": "gpt-6.3-astra",
+ "effort": "low",
+ "tier": "fast",
+ "parallel": true,
+ "post_roll": 0.2,
+ "rows": [
+  {
+   "guesses": {
+    "LIPS [flare]": [
+     "the hat is taller than my pants",
+     "the hat is taller than my bass",
+     "the hat is taller to my pants",
+     "the hat is taller than my base",
+     "the hat is taller than my bags"
+    ]
+   },
+   "local_s": 0.31140304199652746,
+   "encode_s": 0.16979237500345334,
+   "search_s": 0.14161066699307412,
+   "how": "combined",
+   "text": "the hat is taller than my pants",
+   "cloud_s": 1.6648757500224747,
+   "usage": {
+    "input_tokens": 312,
+    "input_tokens_details": {
+     "cache_write_tokens": 0,
+     "cache_write_tokens_details": {
+      "ttl_12h_tokens": 0,
+      "ttl_30m_tokens": 0
+     },
+     "cached_tokens": 0
+    },
+    "output_tokens": 43,
+    "output_tokens_details": {
+     "reasoning_tokens": 30
+    },
+    "total_tokens": 355
+   },
+   "key": "g10_1",
+   "ref": "add this song to my playlist",
+   "crop_s": 0.02106358399032615,
+   "clip_s": 3.6,
+   "skydive_s": 0.0,
+   "total_s": 2.1973423760093285
+  },
+  {
+   "guesses": {
+    "LIPS [flare]": [
+     "jack to open one of my main two",
+     "check to open one of my main two",
+     "the jazz opened one of my main two",
+     "the jack to open one of my main two",
+     "the jazz open one of my main two"
+    ]
+   },
+   "local_s": 0.39558733301237226,
+   "encode_s": 0.23974095797166228,
+   "search_s": 0.15584637504070997,
+   "how": "combined",
+   "text": "just open one of my main two",
+   "cloud_s": 1.6168302919832058,
+   "usage": {
+    "input_tokens": 318,
+    "input_tokens_details": {
+     "cache_write_tokens": 0,
+     "cache_write_tokens_details": {
+      "ttl_12h_tokens": 0,
+      "ttl_30m_tokens": 0
+     },
+     "cached_tokens": 0
+    },
+    "output_tokens": 44,
+    "output_tokens_details": {
+     "reasoning_tokens": 31
+    },
+    "total_tokens": 362
+   },
+   "key": "g11_1",
+   "ref": "share this document with my manager",
+   "crop_s": 0.01964933398994617,
+   "clip_s": 4.0,
+   "skydive_s": 0.0,
+   "total_s": 2.2320669589855244
+  },
+  {
+   "guesses": {
+    "LIPS [flare]": [
+     "what is the chocolate feast",
+     "what is the chocolate feature",
+     "what is the chocolate phase",
+     "what is the chocolate fix",
+     "what is the chocolate fixer"
+    ]
+   },
+   "local_s": 0.4022563330363482,
+   "encode_s": 0.25018579204333946,
+   "search_s": 0.15207054099300876,
+   "how": "combined",
+   "text": "what is the chocolate feast",
+   "cloud_s": 1.1511828749789856,
+   "usage": {
+    "input_tokens": 302,
+    "input_tokens_details": {
+     "cache_write_tokens": 0,
+     "cache_write_tokens_details": {
+      "ttl_12h_tokens": 0,
+      "ttl_30m_tokens": 0
+     },
+     "cached_tokens": 0
+    },
+    "output_tokens": 9,
+    "output_tokens_details": {
+     "reasoning_tokens": 0
+    },
+    "total_tokens": 311
+   },
+   "key": "g12_1",
+   "ref": "what is the shortcut for this",
+   "crop_s": 0.019885791989509016,
+   "clip_s": 4.12,
+   "skydive_s": 0.0,
+   "total_s": 1.7733250000048428
+  },
+  {
+   "guesses": {
+    "LIPS [flare]": [
+     "the crop is phoned to kill the square",
+     "the crop gets phoned to kill the square",
+     "a crop is photographed into a square",
+     "the crop is photographed into a square",
+     "a crop gets phoned to kill the square"
+    ]
+   },
+   "local_s": 0.42355591600062326,
+   "encode_s": 0.22430758300470188,
+   "search_s": 0.19924833299592137,
+   "how": "combined",
+   "text": "crop this photo into a square",
+   "cloud_s": 1.0741493329987861,
+   "usage": {
+    "input_tokens": 318,
+    "input_tokens_details": {
+     "cache_write_tokens": 0,
+     "cache_write_tokens_details": {
+      "ttl_12h_tokens": 0,
+      "ttl_30m_tokens": 0
+     },
+     "cached_tokens": 0
+    },
+    "output_tokens": 10,
+    "output_tokens_details": {
+     "reasoning_tokens": 0
+    },
+    "total_tokens": 328
+   },
+   "key": "g13_1",
+   "ref": "crop this photo into a square",
+   "crop_s": 0.016998417006107047,
+   "clip_s": 3.48,
+   "skydive_s": 0.0,
+   "total_s": 1.7147036660055164
+  },
+  {
+   "guesses": {
+    "LIPS [flare]": [
+     "my background is just married",
+     "my background transparent",
+     "many backgrounds are transparent",
+     "my background is spiritual",
+     "my background is just married to"
+    ]
+   },
+   "local_s": 0.3617907909792848,
+   "encode_s": 0.21762449998641387,
+   "search_s": 0.14416629099287093,
+   "how": "combined",
+   "text": "make my background transparent",
+   "cloud_s": 1.1865980830043554,
+   "usage": {
+    "input_tokens": 299,
+    "input_tokens_details": {
+     "cache_write_tokens": 0,
+     "cache_write_tokens_details": {
+      "ttl_12h_tokens": 0,
+      "ttl_30m_tokens": 0
+     },
+     "cached_tokens": 0
+    },
+    "output_tokens": 8,
+    "output_tokens_details": {
+     "reasoning_tokens": 0
+    },
+    "total_tokens": 307
+   },
+   "key": "g14_1",
+   "ref": "make the background transparent",
+   "crop_s": 0.018907624995335937,
+   "clip_s": 3.84,
+   "skydive_s": 0.0,
+   "total_s": 1.7672964989789761
+  },
+  {
+   "guesses": {
+    "LIPS [flare]": [
+     "connect surface printer",
+     "yes surface printer",
+     "the next selfies printer",
+     "connect selfies printer",
+     "connect to your face printer"
+    ]
+   },
+   "local_s": 0.3261871249997057,
+   "encode_s": 0.21294950001174584,
+   "search_s": 0.11323762498795986,
+   "how": "combined",
+   "text": "connect selphy printer",
+   "cloud_s": 1.131671707960777,
+   "usage": {
+    "input_tokens": 295,
+    "input_tokens_details": {
+     "cache_write_tokens": 0,
+     "cache_write_tokens_details": {
+      "ttl_12h_tokens": 0,
+      "ttl_30m_tokens": 0
+     },
+     "cached_tokens": 0
+    },
+    "output_tokens": 8,
+    "output_tokens_details": {
+     "reasoning_tokens": 0
+    },
+    "total_tokens": 303
+   },
+   "key": "g15_1",
+   "ref": "connect to the office printer",
+   "crop_s": 0.017264166002860293,
+   "clip_s": 3.52,
+   "skydive_s": 0.0,
+   "total_s": 1.675122998963343
+  },
+  {
+   "guesses": {
+    "LIPS [flare]": [
+     "remind me to call the dentist on monday",
+     "remind me to hold the dentist on monday",
+     "remind me to hold the desk on monday",
+     "reminded me to call the dentist on monday",
+     "remind me to all the dentists on monday"
+    ]
+   },
+   "local_s": 0.4488506250199862,
+   "encode_s": 0.24587433302076533,
+   "search_s": 0.20297629199922085,
+   "how": "combined",
+   "text": "remind me to call the dentist on monday",
+   "cloud_s": 1.091682749975007,
+   "usage": {
+    "input_tokens": 317,
+    "input_tokens_details": {
+     "cache_write_tokens": 0,
+     "cache_write_tokens_details": {
+      "ttl_12h_tokens": 0,
+      "ttl_30m_tokens": 0
+     },
+     "cached_tokens": 0
+    },
+    "output_tokens": 13,
+    "output_tokens_details": {
+     "reasoning_tokens": 0
+    },
+    "total_tokens": 330
+   },
+   "key": "g16_1",
+   "ref": "remind me to call the dentist on monday",
+   "crop_s": 0.022364625008776784,
+   "clip_s": 4.56,
+   "skydive_s": 0.0,
+   "total_s": 1.76289800000377
+  },
+  {
+   "guesses": {
+    "LIPS [flare]": [
+     "end up installing for me",
+     "end up a startup for me",
+     "add up a startup for me",
+     "end up install up for me",
+     "end up in a startup for me"
+    ]
+   },
+   "local_s": 0.36956862499937415,
+   "encode_s": 0.21927075000712648,
+   "search_s": 0.15029787499224767,
+   "how": "combined",
+   "text": "open up the app store for me",
+   "cloud_s": 1.8747345420415513,
+   "usage": {
+    "input_tokens": 307,
+    "input_tokens_details": {
+     "cache_write_tokens": 0,
+     "cache_write_tokens_details": {
+      "ttl_12h_tokens": 0,
+      "ttl_30m_tokens": 0
+     },
+     "cached_tokens": 0
+    },
+    "output_tokens": 44,
+    "output_tokens_details": {
+     "reasoning_tokens": 31
+    },
+    "total_tokens": 351
+   },
+   "key": "g17_1",
+   "ref": "add up this column for me",
+   "crop_s": 0.01719179199426435,
+   "clip_s": 3.48,
+   "skydive_s": 0.0,
+   "total_s": 2.46149495903519
+  },
+  {
+   "guesses": {
+    "LIPS [flare]": [
+     "empty distraction",
+     "empty scratch",
+     "empty detraction",
+     "empty attraction",
+     "empty extraction"
+    ]
+   },
+   "local_s": 0.32480520801618695,
+   "encode_s": 0.17578654101816937,
+   "search_s": 0.14901866699801758,
+   "how": "combined",
+   "text": "empty the trash",
+   "cloud_s": 1.2823503330000676,
+   "usage": {
+    "input_tokens": 288,
+    "input_tokens_details": {
+     "cache_write_tokens": 0,
+     "cache_write_tokens_details": {
+      "ttl_12h_tokens": 0,
+      "ttl_30m_tokens": 0
+     },
+     "cached_tokens": 0
+    },
+    "output_tokens": 7,
+    "output_tokens_details": {
+     "reasoning_tokens": 0
+    },
+    "total_tokens": 295
+   },
+   "key": "g18_1",
+   "ref": "empty the trash",
+   "crop_s": 0.013134917011484504,
+   "clip_s": 2.6,
+   "skydive_s": 0.0,
+   "total_s": 1.820290458027739
+  },
+  {
+   "guesses": {
+    "LIPS [flare]": [
+     "wait till you get get stopped",
+     "wait till you get tested up",
+     "wait till you get that stop",
+     "wait until you get get stopped",
+     "wait till you get get stopper"
+    ]
+   },
+   "local_s": 0.399754790996667,
+   "encode_s": 0.2387226659920998,
+   "search_s": 0.1610321250045672,
+   "how": "combined",
+   "text": "wait till you get to the desktop",
+   "cloud_s": 1.6624379170243628,
+   "usage": {
+    "input_tokens": 307,
+    "input_tokens_details": {
+     "cache_write_tokens": 0,
+     "cache_write_tokens_details": {
+      "ttl_12h_tokens": 0,
+      "ttl_30m_tokens": 0
+     },
+     "cached_tokens": 0
+    },
+    "output_tokens": 44,
+    "output_tokens_details": {
+     "reasoning_tokens": 31
+    },
+    "total_tokens": 351
+   },
+   "key": "g19_1",
+   "ref": "switch to the other desktop",
+   "crop_s": 0.017622375016799197,
+   "clip_s": 3.64,
+   "skydive_s": 0.0,
+   "total_s": 2.279815083037829
+  },
+  {
+   "guesses": {
+    "LIPS [flare]": [
+     "open the sentence for the tap",
+     "open the sentence for this app",
+     "open a sentence for the tap",
+     "open a sentence for this app",
+     "open the sentence for the tab"
+    ]
+   },
+   "local_s": 0.3913251669728197,
+   "encode_s": 0.23177966696675867,
+   "search_s": 0.15954550000606105,
+   "how": "combined",
+   "text": "open the settings for this app",
+   "cloud_s": 0.9242935419897549,
+   "usage": {
+    "input_tokens": 307,
+    "input_tokens_details": {
+     "cache_write_tokens": 0,
+     "cache_write_tokens_details": {
+      "ttl_12h_tokens": 0,
+      "ttl_30m_tokens": 0
+     },
+     "cached_tokens": 0
+    },
+    "output_tokens": 10,
+    "output_tokens_details": {
+     "reasoning_tokens": 0
+    },
+    "total_tokens": 317
+   },
+   "key": "g1_1",
+   "ref": "open the settings for this app",
+   "crop_s": 0.016303959011565894,
+   "clip_s": 3.28,
+   "skydive_s": 0.0,
+   "total_s": 1.5319226679741405
+  },
+  {
+   "guesses": {
+    "LIPS [flare]": [
+     "unsubscribe me from this news channel",
+     "unsubscribe me from this newsletter",
+     "unsubscribed me from this news channel",
+     "unsubscribed me from this newsletter",
+     "unsubscribe me from this new data"
+    ]
+   },
+   "local_s": 0.4291383749805391,
+   "encode_s": 0.2114346669986844,
+   "search_s": 0.21770370798185468,
+   "how": "combined",
+   "text": "unsubscribe me from this newsletter",
+   "cloud_s": 1.074803499970585,
+   "usage": {
+    "input_tokens": 307,
+    "input_tokens_details": {
+     "cache_write_tokens": 0,
+     "cache_write_tokens_details": {
+      "ttl_12h_tokens": 0,
+      "ttl_30m_tokens": 0
+     },
+     "cached_tokens": 0
+    },
+    "output_tokens": 9,
+    "output_tokens_details": {
+     "reasoning_tokens": 0
+    },
+    "total_tokens": 316
+   },
+   "key": "g20_1",
+   "ref": "unsubscribe me from this newsletter",
+   "crop_s": 0.019887125003151596,
+   "clip_s": 4.08,
+   "skydive_s": 0.0,
+   "total_s": 1.7238289999542757
+  },
+  {
+   "guesses": {
+    "LIPS [flare]": [
+     "pause the video",
+     "box the video",
+     "box video",
+     "post the video",
+     "pause video"
+    ]
+   },
+   "local_s": 0.19646975002251565,
+   "encode_s": 0.14083854103228077,
+   "search_s": 0.05563120899023488,
+   "how": "combined",
+   "text": "pause the video",
+   "cloud_s": 1.2024638340226375,
+   "usage": {
+    "input_tokens": 290,
+    "input_tokens_details": {
+     "cache_write_tokens": 0,
+     "cache_write_tokens_details": {
+      "ttl_12h_tokens": 0,
+      "ttl_30m_tokens": 0
+     },
+     "cached_tokens": 0
+    },
+    "output_tokens": 7,
+    "output_tokens_details": {
+     "reasoning_tokens": 0
+    },
+    "total_tokens": 297
+   },
+   "key": "g21_1",
+   "ref": "pause the video",
+   "crop_s": 0.011211999983061105,
+   "clip_s": 2.2,
+   "skydive_s": 0.0,
+   "total_s": 1.6101455840282142
+  },
+  {
+   "guesses": {
+    "LIPS [flare]": [
+     "how much noise do i have left",
+     "so how much noise do i have left",
+     "how much noise do i have loved",
+     "how much toys do i have left",
+     "how much groin do i have left"
+    ]
+   },
+   "local_s": 0.3961088750511408,
+   "encode_s": 0.2525626660208218,
+   "search_s": 0.143546209030319,
+   "how": "combined",
+   "text": "how much storage do i have left",
+   "cloud_s": 1.4381367079913616,
+   "usage": {
+    "input_tokens": 314,
+    "input_tokens_details": {
+     "cache_write_tokens": 0,
+     "cache_write_tokens_details": {
+      "ttl_12h_tokens": 0,
+      "ttl_30m_tokens": 0
+     },
+     "cached_tokens": 0
+    },
+    "output_tokens": 38,
+    "output_tokens_details": {
+     "reasoning_tokens": 25
+    },
+    "total_tokens": 352
+   },
+   "key": "g22_1",
+   "ref": "how much storage do i have left",
+   "crop_s": 0.01859241700731218,
+   "clip_s": 3.8,
+   "skydive_s": 0.0,
+   "total_s": 2.0528380000498148
+  },
+  {
+   "guesses": {
+    "LIPS [flare]": [
+     "very disformed with my address",
+     "fill in this form with my address",
+     "feel it disformed with my address",
+     "feeling this form with my address",
+     "feel in this form with my address"
+    ]
+   },
+   "local_s": 0.4980267499922775,
+   "encode_s": 0.23475595895433798,
+   "search_s": 0.2632707910379395,
+   "how": "combined",
+   "text": "fill in this form with my address",
+   "cloud_s": 1.102248708019033,
+   "usage": {
+    "input_tokens": 310,
+    "input_tokens_details": {
+     "cache_write_tokens": 0,
+     "cache_write_tokens_details": {
+      "ttl_12h_tokens": 0,
+      "ttl_30m_tokens": 0
+     },
+     "cached_tokens": 0
+    },
+    "output_tokens": 11,
+    "output_tokens_details": {
+     "reasoning_tokens": 0
+    },
+    "total_tokens": 321
+   },
+   "key": "g23_1",
+   "ref": "fill in this form with my address",
+   "crop_s": 0.019473416003165767,
+   "clip_s": 4.0,
+   "skydive_s": 0.0,
+   "total_s": 1.8197488740144763
+  },
+  {
+   "guesses": {
+    "LIPS [flare]": [
+     "i smoked this page as a beach",
+     "i spoke this page as a beach",
+     "export this page as a beach",
+     "i smoke this page as a beach",
+     "i smoked this base as a beach"
+    ]
+   },
+   "local_s": 0.41468191699823365,
+   "encode_s": 0.259345458005555,
+   "search_s": 0.15533645899267867,
+   "how": "combined",
+   "text": "export this page as a pdf",
+   "cloud_s": 1.1184957920340821,
+   "usage": {
+    "input_tokens": 311,
+    "input_tokens_details": {
+     "cache_write_tokens": 0,
+     "cache_write_tokens_details": {
+      "ttl_12h_tokens": 0,
+      "ttl_30m_tokens": 0
+     },
+     "cached_tokens": 0
+    },
+    "output_tokens": 10,
+    "output_tokens_details": {
+     "reasoning_tokens": 0
+    },
+    "total_tokens": 321
+   },
+   "key": "g24_1",
+   "ref": "export this page as a picture",
+   "crop_s": 0.02098133400431834,
+   "clip_s": 4.28,
+   "skydive_s": 0.0,
+   "total_s": 1.754159043036634
+  },
+  {
+   "guesses": {
+    "LIPS [flare]": [
+     "the next group that i am on my wedding",
+     "the next group then i am on my wedding",
+     "the next little group that i am on my wedding",
+     "external group that i am on my wedding",
+     "next to the group that i am on my wedding"
+    ]
+   },
+   "local_s": 0.3864716659882106,
+   "encode_s": 0.2342744580237195,
+   "search_s": 0.1521972079644911,
+   "how": "combined",
+   "text": "text the group that i am on my way",
+   "cloud_s": 1.0668117909808643,
+   "usage": {
+    "input_tokens": 323,
+    "input_tokens_details": {
+     "cache_write_tokens": 0,
+     "cache_write_tokens_details": {
+      "ttl_12h_tokens": 0,
+      "ttl_30m_tokens": 0
+     },
+     "cached_tokens": 0
+    },
+    "output_tokens": 28,
+    "output_tokens_details": {
+     "reasoning_tokens": 13
+    },
+    "total_tokens": 351
+   },
+   "key": "g25_1",
+   "ref": "text the group that i am on my way",
+   "crop_s": 0.01902183299534954,
+   "clip_s": 3.88,
+   "skydive_s": 0.0,
+   "total_s": 1.6723052899644244
+  },
+  {
+   "guesses": {
+    "LIPS [flare]": [
+     "christ can't defend or luxury when it is a child's team",
+     "christ can't defend or luxury when it is a child's time",
+     "christ can't defend or luxury when it is at a time",
+     "christ can't defend or luxury when it is a child's name",
+     "grants can't defend or luxury when it is a child's team"
+    ]
+   },
+   "local_s": 0.6165204580174759,
+   "encode_s": 0.3764134999946691,
+   "search_s": 0.2401069580228068,
+   "how": "combined",
+   "text": "press command f and look for when it is a childs time",
+   "cloud_s": 1.7221303340047598,
+   "usage": {
+    "input_tokens": 332,
+    "input_tokens_details": {
+     "cache_write_tokens": 0,
+     "cache_write_tokens_details": {
+      "ttl_12h_tokens": 0,
+      "ttl_30m_tokens": 0
+     },
+     "cached_tokens": 0
+    },
+    "output_tokens": 64,
+    "output_tokens_details": {
+     "reasoning_tokens": 46
+    },
+    "total_tokens": 396
+   },
+   "key": "g26_1",
+   "ref": "create a calendar event called lunch with the design team",
+   "crop_s": 0.037902458978351206,
+   "clip_s": 7.56,
+   "skydive_s": 0.0,
+   "total_s": 2.576553251000587
+  },
+  {
+   "guesses": {
+    "LIPS [flare]": [
+     "search the web for best noise cancellation and evolution",
+     "surgery webb for best noise cancellation and evolution",
+     "search the web for best noise cancellation and volunteer",
+     "search the web for best noise cancellation and revolution",
+     "search the web for best noise cancellation and volume"
+    ]
+   },
+   "local_s": 0.5190890000085346,
+   "encode_s": 0.31498620798811316,
+   "search_s": 0.20410279202042148,
+   "how": "combined",
+   "text": "search the web for best noise cancellation and volume",
+   "cloud_s": 1.708150457998272,
+   "usage": {
+    "input_tokens": 321,
+    "input_tokens_details": {
+     "cache_write_tokens": 0,
+     "cache_write_tokens_details": {
+      "ttl_12h_tokens": 0,
+      "ttl_30m_tokens": 0
+     },
+     "cached_tokens": 0
+    },
+    "output_tokens": 30,
+    "output_tokens_details": {
+     "reasoning_tokens": 15
+    },
+    "total_tokens": 351
+   },
+   "key": "g27_1",
+   "ref": "search the web for the best noise cancelling headphones",
+   "crop_s": 0.028138041991041973,
+   "clip_s": 5.8,
+   "skydive_s": 0.0,
+   "total_s": 2.455377499997849
+  },
+  {
+   "guesses": {
+    "LIPS [flare]": [
+     "quiet controlled load exceeds water depends on sunday",
+     "quiet controlled note exceeds water depends on sunday",
+     "quiet controlled note that says water depends on sunday",
+     "quiet controlled glue that says water depends on sunday",
+     "crying a short note that says water depends on sunday"
+    ]
+   },
+   "local_s": 0.5938512500142679,
+   "encode_s": 0.36721079202834517,
+   "search_s": 0.2266404579859227,
+   "how": "combined",
+   "text": "create a short note that says water the plants on sunday",
+   "cloud_s": 1.0515268750023097,
+   "usage": {
+    "input_tokens": 321,
+    "input_tokens_details": {
+     "cache_write_tokens": 0,
+     "cache_write_tokens_details": {
+      "ttl_12h_tokens": 0,
+      "ttl_30m_tokens": 0
+     },
+     "cached_tokens": 0
+    },
+    "output_tokens": 15,
+    "output_tokens_details": {
+     "reasoning_tokens": 0
+    },
+    "total_tokens": 336
+   },
+   "key": "g28_1",
+   "ref": "write a short note that says water the plants on sunday",
+   "crop_s": 0.03426695798407309,
+   "clip_s": 7.16,
+   "skydive_s": 0.0,
+   "total_s": 1.8796450830006506
+  },
+  {
+   "guesses": {
+    "LIPS [flare]": [
+     "both comments say this is exactly what i needed",
+     "but only the comments say this is exactly what i did",
+     "beyond the common design is exactly what i needed",
+     "but only the common design is this exactly what i needed",
+     "but only the common design is exactly what i needed"
+    ]
+   },
+   "local_s": 0.4877753750188276,
+   "encode_s": 0.2936725000035949,
+   "search_s": 0.1941028750152327,
+   "how": "combined",
+   "text": "post a comment saying this is exactly what i needed",
+   "cloud_s": 1.3056423750240356,
+   "usage": {
+    "input_tokens": 327,
+    "input_tokens_details": {
+     "cache_write_tokens": 0,
+     "cache_write_tokens_details": {
+      "ttl_12h_tokens": 0,
+      "ttl_30m_tokens": 0
+     },
+     "cached_tokens": 0
+    },
+    "output_tokens": 30,
+    "output_tokens_details": {
+     "reasoning_tokens": 14
+    },
+    "total_tokens": 357
+   },
+   "key": "g29_1",
+   "ref": "post a comment saying this is exactly what i needed",
+   "crop_s": 0.025335040991194546,
+   "clip_s": 5.2,
+   "skydive_s": 0.0,
+   "total_s": 2.018752791034058
+  },
+  {
+   "guesses": {
+    "LIPS [flare]": [
+     "fatty fatty yellow east i can do",
+     "fatty fatty yellow it's like a new",
+     "fatty fatty yellow it's like a",
+     "fatty fatty yellowy second",
+     "fatty fatty yellow it's like i do"
+    ]
+   },
+   "local_s": 0.4643813330330886,
+   "encode_s": 0.27069016703171656,
+   "search_s": 0.19369116600137204,
+   "how": "combined",
+   "text": "find the yellow sticky note",
+   "cloud_s": 1.723045957973227,
+   "usage": {
+    "input_tokens": 309,
+    "input_tokens_details": {
+     "cache_write_tokens": 0,
+     "cache_write_tokens_details": {
+      "ttl_12h_tokens": 0,
+      "ttl_30m_tokens": 0
+     },
+     "cached_tokens": 0
+    },
+    "output_tokens": 51,
+    "output_tokens_details": {
+     "reasoning_tokens": 40
+    },
+    "total_tokens": 360
+   },
+   "key": "g2_1",
+   "ref": "find the file i downloaded yesterday",
+   "crop_s": 0.023854041995946318,
+   "clip_s": 4.92,
+   "skydive_s": 0.0,
+   "total_s": 2.411281333002262
+  },
+  {
+   "guesses": {
+    "LIPS [flare]": [
+     "it means urban black for the spring triple",
+     "it means urban black for the spirit jumper",
+     "it means urban black for a spring triple",
+     "it means urban black for a spring trip",
+     "it means urban pack for the spring triple"
+    ]
+   },
+   "local_s": 0.5175297500099987,
+   "encode_s": 0.34332095802528784,
+   "search_s": 0.17420879198471084,
+   "how": "combined",
+   "text": "what things should i pack for a spring trip",
+   "cloud_s": 1.9089722919743508,
+   "usage": {
+    "input_tokens": 317,
+    "input_tokens_details": {
+     "cache_write_tokens": 0,
+     "cache_write_tokens_details": {
+      "ttl_12h_tokens": 0,
+      "ttl_30m_tokens": 0
+     },
+     "cached_tokens": 0
+    },
+    "output_tokens": 73,
+    "output_tokens_details": {
+     "reasoning_tokens": 58
+    },
+    "total_tokens": 390
+   },
+   "key": "g30_1",
+   "ref": "name this document plan for the spring trip",
+   "crop_s": 0.03221987499273382,
+   "clip_s": 6.72,
+   "skydive_s": 0.0,
+   "total_s": 2.6587219169770835
+  },
+  {
+   "guesses": {
+    "LIPS [flare]": [
+     "i will be working from home on thursday",
+     "i will be walking from home on thursday",
+     "i will be wearing from home on thursday",
+     "i will be rolling from home on thursday",
+     "i will be working from oma on thursday"
+    ]
+   },
+   "local_s": 0.41907149995677173,
+   "encode_s": 0.23057204199722037,
+   "search_s": 0.18849945795955136,
+   "how": "combined",
+   "text": "i will be working from home on thursday",
+   "cloud_s": 1.3580152920330875,
+   "usage": {
+    "input_tokens": 322,
+    "input_tokens_details": {
+     "cache_write_tokens": 0,
+     "cache_write_tokens_details": {
+      "ttl_12h_tokens": 0,
+      "ttl_30m_tokens": 0
+     },
+     "cached_tokens": 0
+    },
+    "output_tokens": 13,
+    "output_tokens_details": {
+     "reasoning_tokens": 0
+    },
+    "total_tokens": 335
+   },
+   "key": "g31_1",
+   "ref": "i will be working from home on thursday",
+   "crop_s": 0.020766833011293784,
+   "clip_s": 4.28,
+   "skydive_s": 0.0,
+   "total_s": 1.997853625001153
+  },
+  {
+   "guesses": {
+    "LIPS [flare]": [
+     "we have the arrow lip here here",
+     "we have the arrow hyperia",
+     "we have the arrow limp here here",
+     "we have the aerial limp here here",
+     "we have the aerial lip here here"
+    ]
+   },
+   "local_s": 0.4250586249982007,
+   "encode_s": 0.2558818749967031,
+   "search_s": 0.16917675000149757,
+   "how": "combined",
+   "text": "move the arrow up here",
+   "cloud_s": 1.405427084013354,
+   "usage": {
+    "input_tokens": 311,
+    "input_tokens_details": {
+     "cache_write_tokens": 0,
+     "cache_write_tokens_details": {
+      "ttl_12h_tokens": 0,
+      "ttl_30m_tokens": 0
+     },
+     "cached_tokens": 0
+    },
+    "output_tokens": 20,
+    "output_tokens_details": {
+     "reasoning_tokens": 9
+    },
+    "total_tokens": 331
+   },
+   "key": "g32_1",
+   "ref": "could we have our call a bit earlier",
+   "crop_s": 0.02200383401941508,
+   "clip_s": 4.6,
+   "skydive_s": 0.0,
+   "total_s": 2.05248954303097
+  },
+  {
+   "guesses": {
+    "LIPS [flare]": [
+     "happy morning i hope you have a wonderful day",
+     "happy birthday i hope you have a wonderful day",
+     "happy birthday i hope to have a wonderful day",
+     "happy morning i hope to have a wonderful day",
+     "happy birthday and hope to have a wonderful day"
+    ]
+   },
+   "local_s": 0.43912233400624245,
+   "encode_s": 0.27452958398498595,
+   "search_s": 0.1645927500212565,
+   "how": "combined",
+   "text": "happy birthday i hope you have a wonderful day",
+   "cloud_s": 1.0301599170197733,
+   "usage": {
+    "input_tokens": 322,
+    "input_tokens_details": {
+     "cache_write_tokens": 0,
+     "cache_write_tokens_details": {
+      "ttl_12h_tokens": 0,
+      "ttl_30m_tokens": 0
+     },
+     "cached_tokens": 0
+    },
+    "output_tokens": 13,
+    "output_tokens_details": {
+     "reasoning_tokens": 0
+    },
+    "total_tokens": 335
+   },
+   "key": "g33_1",
+   "ref": "happy birthday i hope you have a wonderful day",
+   "crop_s": 0.02185858300072141,
+   "clip_s": 4.52,
+   "skydive_s": 0.0,
+   "total_s": 1.691140834026737
+  },
+  {
+   "guesses": {
+    "LIPS [flare]": [
+     "the package should arrive by the end of a week",
+     "the package should arrive by the end of the week",
+     "the back should arrive by the end of a week",
+     "the back should arrive by the end of the week",
+     "the baggage should arrive by the end of a week"
+    ]
+   },
+   "local_s": 0.46318379195872694,
+   "encode_s": 0.24561374995391816,
+   "search_s": 0.21757004200480878,
+   "how": "combined",
+   "text": "the package should arrive by the end of the week",
+   "cloud_s": 0.7906595419626683,
+   "usage": {
+    "input_tokens": 327,
+    "input_tokens_details": {
+     "cache_write_tokens": 0,
+     "cache_write_tokens_details": {
+      "ttl_12h_tokens": 0,
+      "ttl_30m_tokens": 0
+     },
+     "cached_tokens": 0
+    },
+    "output_tokens": 14,
+    "output_tokens_details": {
+     "reasoning_tokens": 0
+    },
+    "total_tokens": 341
+   },
+   "key": "g34_1",
+   "ref": "the package should arrive by the end of the week",
+   "crop_s": 0.019857166975270957,
+   "clip_s": 4.24,
+   "skydive_s": 0.0,
+   "total_s": 1.4737005008966662
+  },
+  {
+   "guesses": {
+    "LIPS [flare]": [
+     "i am not sure yet but i will let you go to school",
+     "i am not sure yet but i will let you go to",
+     "i am not sure yet but i will let you know the school",
+     "i am not sure yet but i will let you know it too",
+     "i am not sure yet but i will let you know in school"
+    ]
+   },
+   "local_s": 0.44702104199677706,
+   "encode_s": 0.27801920799538493,
+   "search_s": 0.16900183400139213,
+   "how": "combined",
+   "text": "i am not sure yet but i will let you know soon",
+   "cloud_s": 1.113680333015509,
+   "usage": {
+    "input_tokens": 341,
+    "input_tokens_details": {
+     "cache_write_tokens": 0,
+     "cache_write_tokens_details": {
+      "ttl_12h_tokens": 0,
+      "ttl_30m_tokens": 0
+     },
+     "cached_tokens": 0
+    },
+    "output_tokens": 16,
+    "output_tokens_details": {
+     "reasoning_tokens": 0
+    },
+    "total_tokens": 357
+   },
+   "key": "g35_1",
+   "ref": "i am not sure yet but i will let you know soon",
+   "crop_s": 0.027460999990580603,
+   "clip_s": 5.76,
+   "skydive_s": 0.0,
+   "total_s": 1.7881623750028666
+  },
+  {
+   "guesses": {
+    "LIPS [flare]": [
+     "please remember to knock the door when you leave",
+     "please remember to knock on the door when you leave",
+     "please remember to knock the store when you leave",
+     "please remember to target the door when you leave",
+     "please remember to darken the door when you leave"
+    ]
+   },
+   "local_s": 0.41601879202062264,
+   "encode_s": 0.2798136670025997,
+   "search_s": 0.13620512501802295,
+   "how": "combined",
+   "text": "please remember to lock the door when you leave",
+   "cloud_s": 1.2245934170205146,
+   "usage": {
+    "input_tokens": 324,
+    "input_tokens_details": {
+     "cache_write_tokens": 0,
+     "cache_write_tokens_details": {
+      "ttl_12h_tokens": 0,
+      "ttl_30m_tokens": 0
+     },
+     "cached_tokens": 0
+    },
+    "output_tokens": 13,
+    "output_tokens_details": {
+     "reasoning_tokens": 0
+    },
+    "total_tokens": 337
+   },
+   "key": "g36_1",
+   "ref": "please remember to lock the door when you leave",
+   "crop_s": 0.025513083004625514,
+   "clip_s": 5.28,
+   "skydive_s": 0.0,
+   "total_s": 1.8661252920457627
+  },
+  {
+   "guesses": {
+    "LIPS [flare]": [
+     "i was ready to meet you at the convert",
+     "i was ready to meet you at a good voice",
+     "i was ready to meet you at a convert",
+     "it was ready to meet you at the convert",
+     "he was ready to meet you at the convert"
+    ]
+   },
+   "local_s": 0.36032883304869756,
+   "encode_s": 0.2242053750087507,
+   "search_s": 0.13612345803994685,
+   "how": "combined",
+   "text": "i was ready to meet you at the concert",
+   "cloud_s": 1.1059943750151433,
+   "usage": {
+    "input_tokens": 323,
+    "input_tokens_details": {
+     "cache_write_tokens": 0,
+     "cache_write_tokens_details": {
+      "ttl_12h_tokens": 0,
+      "ttl_30m_tokens": 0
+     },
+     "cached_tokens": 0
+    },
+    "output_tokens": 13,
+    "output_tokens_details": {
+     "reasoning_tokens": 0
+    },
+    "total_tokens": 336
+   },
+   "key": "g37_1",
+   "ref": "it was great to meet you at the conference",
+   "crop_s": 0.01926783300586976,
+   "clip_s": 4.04,
+   "skydive_s": 0.0,
+   "total_s": 1.6855910410697106
+  },
+  {
+   "guesses": {
+    "LIPS [flare]": [
+     "weighing almost calories for every day",
+     "weighing almost calorie for every day",
+     "weighing almost calories of coffee again",
+     "weighing almost calories of coffee that",
+     "weighing almost calories of coffee dead"
+    ]
+   },
+   "local_s": 0.43194370897253975,
+   "encode_s": 0.2433058749884367,
+   "search_s": 0.18863783398410305,
+   "how": "combined",
+   "text": "how many calories should i eat every day",
+   "cloud_s": 1.808662750001531,
+   "usage": {
+    "input_tokens": 307,
+    "input_tokens_details": {
+     "cache_write_tokens": 0,
+     "cache_write_tokens_details": {
+      "ttl_12h_tokens": 0,
+      "ttl_30m_tokens": 0
+     },
+     "cached_tokens": 0
+    },
+    "output_tokens": 42,
+    "output_tokens_details": {
+     "reasoning_tokens": 28
+    },
+    "total_tokens": 349
+   },
+   "key": "g38_1",
+   "ref": "we are almost out of coffee again",
+   "crop_s": 0.02035216600052081,
+   "clip_s": 4.16,
+   "skydive_s": 0.0,
+   "total_s": 2.460958624974592
+  },
+  {
+   "guesses": {
+    "LIPS [flare]": [
+     "i have attached a report to last fall",
+     "i have attached a report to the last fall",
+     "i have attached a report across the fall",
+     "i have attached a report to us in fall",
+     "i have attached the report to last fall"
+    ]
+   },
+   "local_s": 0.4639907919918187,
+   "encode_s": 0.2950093750259839,
+   "search_s": 0.1689814169658348,
+   "how": "combined",
+   "text": "i have attached a report from last fall",
+   "cloud_s": 1.8347582500427961,
+   "usage": {
+    "input_tokens": 319,
+    "input_tokens_details": {
+     "cache_write_tokens": 0,
+     "cache_write_tokens_details": {
+      "ttl_12h_tokens": 0,
+      "ttl_30m_tokens": 0
+     },
+     "cached_tokens": 0
+    },
+    "output_tokens": 37,
+    "output_tokens_details": {
+     "reasoning_tokens": 23
+    },
+    "total_tokens": 356
+   },
+   "key": "g39_1",
+   "ref": "i have attached the report you asked for",
+   "crop_s": 0.02477954200003296,
+   "clip_s": 5.32,
+   "skydive_s": 0.0,
+   "total_s": 2.523528584034648
+  },
+  {
+   "guesses": {
+    "LIPS [flare]": [
+     "mainly speaking for sweden",
+     "making this video for sweden",
+     "maintenance within 420",
+     "making this video for a sweater",
+     "mainly speaking for sweet"
+    ]
+   },
+   "local_s": 0.34521512500941753,
+   "encode_s": 0.2172217500046827,
+   "search_s": 0.12799337500473484,
+   "how": "combined",
+   "text": "make this video full screen",
+   "cloud_s": 1.3350469170254655,
+   "usage": {
+    "input_tokens": 302,
+    "input_tokens_details": {
+     "cache_write_tokens": 0,
+     "cache_write_tokens_details": {
+      "ttl_12h_tokens": 0,
+      "ttl_30m_tokens": 0
+     },
+     "cached_tokens": 0
+    },
+    "output_tokens": 27,
+    "output_tokens_details": {
+     "reasoning_tokens": 16
+    },
+    "total_tokens": 329
+   },
+   "key": "g3_1",
+   "ref": "make this window full screen",
+   "crop_s": 0.015698583010816947,
+   "clip_s": 3.16,
+   "skydive_s": 0.0,
+   "total_s": 1.8959606250457
+  },
+  {
+   "guesses": {
+    "LIPS [flare]": [
+     "do you want to grab tea everywhere",
+     "do you want to ramsey everywhere",
+     "do you want to rape tea everywhere",
+     "do you want to grab the tea everywhere",
+     "do you want to wrap tea everywhere"
+    ]
+   },
+   "local_s": 0.3945237079751678,
+   "encode_s": 0.22129216598114,
+   "search_s": 0.1732315419940278,
+   "how": "combined",
+   "text": "do you want to grab tea after work",
+   "cloud_s": 1.4157059169956483,
+   "usage": {
+    "input_tokens": 313,
+    "input_tokens_details": {
+     "cache_write_tokens": 0,
+     "cache_write_tokens_details": {
+      "ttl_12h_tokens": 0,
+      "ttl_30m_tokens": 0
+     },
+     "cached_tokens": 0
+    },
+    "output_tokens": 26,
+    "output_tokens_details": {
+     "reasoning_tokens": 12
+    },
+    "total_tokens": 339
+   },
+   "key": "g40_1",
+   "ref": "do you want to grab dinner after work",
+   "crop_s": 0.020705959002953023,
+   "clip_s": 4.28,
+   "skydive_s": 0.0,
+   "total_s": 2.0309355839737693
+  },
+  {
+   "guesses": {
+    "LIPS [flare]": [
+     "turned off notifications for an hour",
+     "turn off notifications for an hour",
+     "turns off notifications for an hour",
+     "turning off notifications for an hour",
+     "turned off notification for an hour"
+    ]
+   },
+   "local_s": 0.37136241601547226,
+   "encode_s": 0.22105608304264024,
+   "search_s": 0.15030633297283202,
+   "how": "combined",
+   "text": "turn off notifications for an hour",
+   "cloud_s": 1.1437234579934739,
+   "usage": {
+    "input_tokens": 307,
+    "input_tokens_details": {
+     "cache_write_tokens": 0,
+     "cache_write_tokens_details": {
+      "ttl_12h_tokens": 0,
+      "ttl_30m_tokens": 0
+     },
+     "cached_tokens": 0
+    },
+    "output_tokens": 10,
+    "output_tokens_details": {
+     "reasoning_tokens": 0
+    },
+    "total_tokens": 317
+   },
+   "key": "g4_1",
+   "ref": "turn off notifications for an hour",
+   "crop_s": 0.018857916991692036,
+   "clip_s": 3.88,
+   "skydive_s": 0.0,
+   "total_s": 1.7339437910006381
+  },
+  {
+   "guesses": {
+    "LIPS [flare]": [
+     "show me my credit in the mouth",
+     "show me my credit in the mouse",
+     "show me my credit smiles",
+     "show me my credit smells",
+     "show me my career in the mouth"
+    ]
+   },
+   "local_s": 0.3992284160340205,
+   "encode_s": 0.22153458301909268,
+   "search_s": 0.1776938330149278,
+   "how": "combined",
+   "text": "show me my current emails",
+   "cloud_s": 1.1984871250460856,
+   "usage": {
+    "input_tokens": 308,
+    "input_tokens_details": {
+     "cache_write_tokens": 0,
+     "cache_write_tokens_details": {
+      "ttl_12h_tokens": 0,
+      "ttl_30m_tokens": 0
+     },
+     "cached_tokens": 0
+    },
+    "output_tokens": 34,
+    "output_tokens_details": {
+     "reasoning_tokens": 23
+    },
+    "total_tokens": 342
+   },
+   "key": "g5_1",
+   "ref": "show me my unread emails",
+   "crop_s": 0.016789459012215957,
+   "clip_s": 3.44,
+   "skydive_s": 0.0,
+   "total_s": 1.814505000092322
+  },
+  {
+   "guesses": {
+    "LIPS [flare]": [
+     "zoom out so i can see the homepage",
+     "zoom out so i can see the home page",
+     "zoom out so i get to see the homepage",
+     "to zoom out so i can see the homepage",
+     "zoom house so i can see the homepage"
+    ]
+   },
+   "local_s": 0.3790535840089433,
+   "encode_s": 0.22583495895378292,
+   "search_s": 0.15321862505516037,
+   "how": "combined",
+   "text": "zoom out so i can see the homepage",
+   "cloud_s": 1.519262250047177,
+   "usage": {
+    "input_tokens": 320,
+    "input_tokens_details": {
+     "cache_write_tokens": 0,
+     "cache_write_tokens_details": {
+      "ttl_12h_tokens": 0,
+      "ttl_30m_tokens": 0
+     },
+     "cached_tokens": 0
+    },
+    "output_tokens": 12,
+    "output_tokens_details": {
+     "reasoning_tokens": 0
+    },
+    "total_tokens": 332
+   },
+   "key": "g6_1",
+   "ref": "zoom out so i can see the whole page",
+   "crop_s": 0.02090508400578983,
+   "clip_s": 4.24,
+   "skydive_s": 0.0,
+   "total_s": 2.1192209180619104
+  },
+  {
+   "guesses": {
+    "LIPS [flare]": [
+     "i got the first second",
+     "i got the first section",
+     "i got the first sentence",
+     "i got the verse second",
+     "i get the first second"
+    ]
+   },
+   "local_s": 0.32372737501282245,
+   "encode_s": 0.21080658299615607,
+   "search_s": 0.11292079201666638,
+   "how": "combined",
+   "text": "highlight the first sentence",
+   "cloud_s": 1.395118167041801,
+   "usage": {
+    "input_tokens": 302,
+    "input_tokens_details": {
+     "cache_write_tokens": 0,
+     "cache_write_tokens_details": {
+      "ttl_12h_tokens": 0,
+      "ttl_30m_tokens": 0
+     },
+     "cached_tokens": 0
+    },
+    "output_tokens": 31,
+    "output_tokens_details": {
+     "reasoning_tokens": 21
+    },
+    "total_tokens": 333
+   },
+   "key": "g7_1",
+   "ref": "highlight the first sentence",
+   "crop_s": 0.01733366699772887,
+   "clip_s": 3.56,
+   "skydive_s": 0.0,
+   "total_s": 1.9361792090523522
+  },
+  {
+   "guesses": {
+    "LIPS [flare]": [
+     "make sense of a new document",
+     "make sense of the new document",
+     "makes sense of a new document",
+     "makes it into a new document",
+     "makes a clearly new document"
+    ]
+   },
+   "local_s": 0.35727049998240545,
+   "encode_s": 0.19980262499302626,
+   "search_s": 0.1574678749893792,
+   "how": "combined",
+   "text": "make this into a new document",
+   "cloud_s": 0.9556481670006178,
+   "usage": {
+    "input_tokens": 306,
+    "input_tokens_details": {
+     "cache_write_tokens": 0,
+     "cache_write_tokens_details": {
+      "ttl_12h_tokens": 0,
+      "ttl_30m_tokens": 0
+     },
+     "cached_tokens": 0
+    },
+    "output_tokens": 10,
+    "output_tokens_details": {
+     "reasoning_tokens": 0
+    },
+    "total_tokens": 316
+   },
+   "key": "g8_1",
+   "ref": "paste it into a new document",
+   "crop_s": 0.0170693330001086,
+   "clip_s": 3.48,
+   "skydive_s": 0.0,
+   "total_s": 1.5299879999831318
+  },
+  {
+   "guesses": {
+    "LIPS [flare]": [
+     "torture is passion for moral reflection",
+     "torture is passion for morals reflection",
+     "torture is passionate for moral reflection",
+     "torture is passion for morality reflection",
+     "choice is passionate for morality reflects you"
+    ]
+   },
+   "local_s": 0.4473418749985285,
+   "encode_s": 0.22341116599272937,
+   "search_s": 0.22393070900579914,
+   "how": "combined",
+   "text": "search for a passage for moral reflection",
+   "cloud_s": 1.3590690410346724,
+   "usage": {
+    "input_tokens": 308,
+    "input_tokens_details": {
+     "cache_write_tokens": 0,
+     "cache_write_tokens_details": {
+      "ttl_12h_tokens": 0,
+      "ttl_30m_tokens": 0
+     },
+     "cached_tokens": 0
+    },
+    "output_tokens": 33,
+    "output_tokens_details": {
+     "reasoning_tokens": 20
+    },
+    "total_tokens": 341
+   },
+   "key": "g9_1",
+   "ref": "search this page for the word refund",
+   "crop_s": 0.020908125006826594,
+   "clip_s": 4.48,
+   "skydive_s": 0.0,
+   "total_s": 2.0273190410400277
+  }
+ ]
+}

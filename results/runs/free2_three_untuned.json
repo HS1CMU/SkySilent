@@ -1,0 +1,2136 @@
+{
+ "session": "free2",
+ "readers": [
+  "big",
+  "flare",
+  "braven"
+ ],
+ "calib": "calib",
+ "model": "gpt-6.3-astra",
+ "effort": "low",
+ "tier": null,
+ "parallel": true,
+ "post_roll": 0.4,
+ "rows": [
+  {
+   "guesses": {
+    "LIPS [big]": [
+     "and this is all illuminated",
+     "and this is all illuminated base",
+     "and this is all glutamate based",
+     "and this is all glutamine based",
+     "and this is all illuminated piece"
+    ],
+    "LIPS [flare]": [
+     "the hat is taller than my pants",
+     "the hat is taller than my bass",
+     "the hat is taller to my pants",
+     "the hat is taller than my base",
+     "the hat is taller than my bags"
+    ],
+    "LIPS [braven]": [
+     "i added this dollar to my pants i",
+     "i added this daughter to my buddies i",
+     "i added this daughter to my pants i",
+     "i added this dollar to my plate i",
+     "i added this dollar to my bed i"
+    ]
+   },
+   "local_s": 1.0015588329988532,
+   "encode_s": 0.36197208298835903,
+   "search_s": 0.6395867500104941,
+   "how": "combined",
+   "text": "add this folder to my favorites",
+   "cloud_s": 2.118497333023697,
+   "usage": {
+    "input_tokens": 406,
+    "input_tokens_details": {
+     "cache_write_tokens": 0,
+     "cache_write_tokens_details": {
+      "ttl_12h_tokens": 0,
+      "ttl_30m_tokens": 0
+     },
+     "cached_tokens": 0
+    },
+    "output_tokens": 43,
+    "output_tokens_details": {
+     "reasoning_tokens": 31
+    },
+    "total_tokens": 449
+   },
+   "key": "g10_1",
+   "ref": "add this song to my playlist",
+   "crop_s": 0.02106358399032615,
+   "clip_s": 3.8,
+   "skydive_s": 0.0,
+   "total_s": 3.5411197500128764
+  },
+  {
+   "guesses": {
+    "LIPS [big]": [
+     "jay told me what my manager",
+     "jax told me what my manager",
+     "jay told me what my mate knew",
+     "jay told me one of my managers",
+     "jacob what am i making you"
+    ],
+    "LIPS [flare]": [
+     "jack to open one of my main two",
+     "check to open one of my main two",
+     "the jazz opened one of my main two",
+     "the jazz open one of my main two",
+     "the jack to open one of my main two"
+    ],
+    "LIPS [braven]": [
+     "j this is urban what am i made to do",
+     "j this is urban what am i meant to do",
+     "j this is urban what am i meant to do i",
+     "jay this is urban what am i made to do",
+     "j this is urban what am i managing to"
+    ]
+   },
+   "local_s": 1.1648651669966057,
+   "encode_s": 0.4521727920509875,
+   "search_s": 0.7126923749456182,
+   "how": "combined",
+   "text": "just open one of my messages",
+   "cloud_s": 2.704693750012666,
+   "usage": {
+    "input_tokens": 425,
+    "input_tokens_details": {
+     "cache_write_tokens": 0,
+     "cache_write_tokens_details": {
+      "ttl_12h_tokens": 0,
+      "ttl_30m_tokens": 0
+     },
+     "cached_tokens": 0
+    },
+    "output_tokens": 60,
+    "output_tokens_details": {
+     "reasoning_tokens": 48
+    },
+    "total_tokens": 485
+   },
+   "key": "g11_1",
+   "ref": "share this document with my manager",
+   "crop_s": 0.01964933398994617,
+   "clip_s": 4.2,
+   "skydive_s": 0.0,
+   "total_s": 4.289208250999218
+  },
+  {
+   "guesses": {
+    "LIPS [big]": [
+     "what is the target of this",
+     "what is the journey of this",
+     "what is the dark color of this",
+     "what is the journey that you'll find",
+     "what is the journey that you'll feel it"
+    ],
+    "LIPS [flare]": [
+     "what is the chocolate feast",
+     "what is the chocolate phase",
+     "what is the chocolate feature",
+     "what is the chocolate fix",
+     "what is the chocolate fixer"
+    ],
+    "LIPS [braven]": [
+     "what is the sturdy color for this what",
+     "what it is deserted on the fitness ns",
+     "what it is deserted in the fitness",
+     "what it is deserted on the fitness",
+     "what it is deserted in the fitness i"
+    ]
+   },
+   "local_s": 1.1852028330322355,
+   "encode_s": 0.44568970799446106,
+   "search_s": 0.7395131250377744,
+   "how": "combined",
+   "text": "what is the shortcut for this",
+   "cloud_s": 1.8268579170107841,
+   "usage": {
+    "input_tokens": 397,
+    "input_tokens_details": {
+     "cache_write_tokens": 0,
+     "cache_write_tokens_details": {
+      "ttl_12h_tokens": 0,
+      "ttl_30m_tokens": 0
+     },
+     "cached_tokens": 0
+    },
+    "output_tokens": 22,
+    "output_tokens_details": {
+     "reasoning_tokens": 10
+    },
+    "total_tokens": 419
+   },
+   "key": "g12_1",
+   "ref": "what is the shortcut for this",
+   "crop_s": 0.019885791989509016,
+   "clip_s": 4.32,
+   "skydive_s": 0.0,
+   "total_s": 3.4319465420325286
+  },
+  {
+   "guesses": {
+    "LIPS [big]": [
+     "a crop is full to the square",
+     "the crop is full to the square",
+     "a crop that's full to the square",
+     "a crop is full to the squad",
+     "a crop is full to the squat"
+    ],
+    "LIPS [flare]": [
+     "the crop is phoned to kill the square",
+     "a crop is photographed into a square",
+     "the crop gets phoned to kill the square",
+     "the crop is photographed into a square",
+     "a crop is phoned to kill the square"
+    ],
+    "LIPS [braven]": [
+     "ns crop his photo into a sweat lg",
+     "a crop is a photo a sweat lg",
+     "ns crop its photo a sweat lg",
+     "ns a crop is a photo a sweat lg",
+     "a crop is a photo a sweater a"
+    ]
+   },
+   "local_s": 1.2466208330006339,
+   "encode_s": 0.3714950419962406,
+   "search_s": 0.8751257910043932,
+   "how": "combined",
+   "text": "crop this photo into a square",
+   "cloud_s": 1.3138315830146894,
+   "usage": {
+    "input_tokens": 416,
+    "input_tokens_details": {
+     "cache_write_tokens": 0,
+     "cache_write_tokens_details": {
+      "ttl_12h_tokens": 0,
+      "ttl_30m_tokens": 0
+     },
+     "cached_tokens": 0
+    },
+    "output_tokens": 10,
+    "output_tokens_details": {
+     "reasoning_tokens": 0
+    },
+    "total_tokens": 426
+   },
+   "key": "g13_1",
+   "ref": "crop this photo into a square",
+   "crop_s": 0.016998417006107047,
+   "clip_s": 3.68,
+   "skydive_s": 0.0,
+   "total_s": 2.97745083302143
+  },
+  {
+   "guesses": {
+    "LIPS [big]": [
+     "my background is just married",
+     "my background just married",
+     "my background is transparent",
+     "my background was married",
+     "my background is just married to"
+    ],
+    "LIPS [flare]": [
+     "my background transparent",
+     "my background is just married",
+     "my background is married",
+     "my background is just parent",
+     "my background is just barren"
+    ],
+    "LIPS [braven]": [
+     "my spiral transparent i",
+     "but background transparent i",
+     "my spiral could transparent i",
+     "my spiral or transparent i",
+     "my spy will continue transparent i"
+    ]
+   },
+   "local_s": 1.0480723330401815,
+   "encode_s": 0.4569455829914659,
+   "search_s": 0.5911267500487156,
+   "how": "combined",
+   "text": "make my background transparent",
+   "cloud_s": 1.9606347500230186,
+   "usage": {
+    "input_tokens": 369,
+    "input_tokens_details": {
+     "cache_write_tokens": 0,
+     "cache_write_tokens_details": {
+      "ttl_12h_tokens": 0,
+      "ttl_30m_tokens": 0
+     },
+     "cached_tokens": 0
+    },
+    "output_tokens": 8,
+    "output_tokens_details": {
+     "reasoning_tokens": 0
+    },
+    "total_tokens": 377
+   },
+   "key": "g14_1",
+   "ref": "make the background transparent",
+   "crop_s": 0.018907624995335937,
+   "clip_s": 4.04,
+   "skydive_s": 0.0,
+   "total_s": 3.427614708058536
+  },
+  {
+   "guesses": {
+    "LIPS [big]": [
+     "that's the first printer",
+     "that's the first picture",
+     "that's the first brick",
+     "that's a fixed printer",
+     "that's a fixed pointer"
+    ],
+    "LIPS [flare]": [
+     "connect surface printer",
+     "yes surface printer",
+     "the next selfies printer",
+     "connect selfies printer",
+     "the next selfie sprinter"
+    ],
+    "LIPS [braven]": [
+     "ns against their faceprinter",
+     "against their faceprinter",
+     "ns against a faceprinter",
+     "ns against a facebook girl",
+     "ns against their facebook girl"
+    ]
+   },
+   "local_s": 1.7194475840078667,
+   "encode_s": 0.48100854200311005,
+   "search_s": 1.2384390420047566,
+   "how": "combined",
+   "text": "connect to the first printer",
+   "cloud_s": 1.918109458987601,
+   "usage": {
+    "input_tokens": 362,
+    "input_tokens_details": {
+     "cache_write_tokens": 0,
+     "cache_write_tokens_details": {
+      "ttl_12h_tokens": 0,
+      "ttl_30m_tokens": 0
+     },
+     "cached_tokens": 0
+    },
+    "output_tokens": 25,
+    "output_tokens_details": {
+     "reasoning_tokens": 14
+    },
+    "total_tokens": 387
+   },
+   "key": "g15_1",
+   "ref": "connect to the office printer",
+   "crop_s": 0.017264166002860293,
+   "clip_s": 3.72,
+   "skydive_s": 0.0,
+   "total_s": 4.054821208998328
+  },
+  {
+   "guesses": {
+    "LIPS [big]": [
+     "remind me to call the dentist on monday",
+     "remind me to call the dances on monday",
+     "remind me to call the dancers on monday",
+     "remind me to call a dentist on monday",
+     "we may begin to call the dentist on monday"
+    ],
+    "LIPS [flare]": [
+     "remind me to call the dentist on monday",
+     "remind me to hold the dentist on monday",
+     "remind me to hold the desk on monday",
+     "reminded me to call the dentist on monday",
+     "remind me to hold the dead on monday"
+    ],
+    "LIPS [braven]": [
+     "remind me to call the dentist on monday i",
+     "remind me to call the dentist on monday lg",
+     "remind me to call the dentist on monday to",
+     "remind me to call the dances on monday i",
+     "remind me to call the dances on monday lg"
+    ]
+   },
+   "local_s": 2.2904351669712923,
+   "encode_s": 0.5459887500037439,
+   "search_s": 1.7444464169675484,
+   "how": "combined",
+   "text": "remind me to call the dentist on monday",
+   "cloud_s": 1.6925735420081764,
+   "usage": {
+    "input_tokens": 426,
+    "input_tokens_details": {
+     "cache_write_tokens": 0,
+     "cache_write_tokens_details": {
+      "ttl_12h_tokens": 0,
+      "ttl_30m_tokens": 0
+     },
+     "cached_tokens": 0
+    },
+    "output_tokens": 13,
+    "output_tokens_details": {
+     "reasoning_tokens": 0
+    },
+    "total_tokens": 439
+   },
+   "key": "g16_1",
+   "ref": "remind me to call the dentist on monday",
+   "crop_s": 0.022364625008776784,
+   "clip_s": 4.76,
+   "skydive_s": 0.0,
+   "total_s": 4.405373333988246
+  },
+  {
+   "guesses": {
+    "LIPS [big]": [
+     "add up this top for me",
+     "end up in the top for me",
+     "add up this column for me",
+     "add up this column for money",
+     "end up in this top for me"
+    ],
+    "LIPS [flare]": [
+     "end up installing for me",
+     "had a ps startup for me",
+     "end up install it for me",
+     "add up a startup for me",
+     "end up a startup for me"
+    ],
+    "LIPS [braven]": [
+     "ns end up in a startup for me i",
+     "end up in a startup for me i",
+     "ns end up a startup for me i",
+     "ns end up in a start up for me i",
+     "end up a startup for me i"
+    ]
+   },
+   "local_s": 1.0990185829577968,
+   "encode_s": 0.4085059579811059,
+   "search_s": 0.6905126249766909,
+   "how": "combined",
+   "text": "add up this column for me",
+   "cloud_s": 3.059061790991109,
+   "usage": {
+    "input_tokens": 403,
+    "input_tokens_details": {
+     "cache_write_tokens": 0,
+     "cache_write_tokens_details": {
+      "ttl_12h_tokens": 0,
+      "ttl_30m_tokens": 0
+     },
+     "cached_tokens": 0
+    },
+    "output_tokens": 45,
+    "output_tokens_details": {
+     "reasoning_tokens": 33
+    },
+    "total_tokens": 448
+   },
+   "key": "g17_1",
+   "ref": "add up this column for me",
+   "crop_s": 0.01719179199426435,
+   "clip_s": 3.68,
+   "skydive_s": 0.0,
+   "total_s": 4.57527216594317
+  },
+  {
+   "guesses": {
+    "LIPS [big]": [
+     "empty distraction",
+     "an empty distraction",
+     "empathy and distraction",
+     "ambient distraction",
+     "ambient interaction"
+    ],
+    "LIPS [flare]": [
+     "empty distraction",
+     "empty scratch",
+     "empty detraction",
+     "empty attraction",
+     "empty tracks"
+    ],
+    "LIPS [braven]": [
+     "empty distraction and",
+     "empty distraction the",
+     "empty distraction i",
+     "empty distraction we",
+     "empty distraction but"
+    ]
+   },
+   "local_s": 2.145568041014485,
+   "encode_s": 0.40211666602408513,
+   "search_s": 1.7434513749904,
+   "how": "combined",
+   "text": "empty the trash can",
+   "cloud_s": 1.951683541003149,
+   "usage": {
+    "input_tokens": 338,
+    "input_tokens_details": {
+     "cache_write_tokens": 0,
+     "cache_write_tokens_details": {
+      "ttl_12h_tokens": 0,
+      "ttl_30m_tokens": 0
+     },
+     "cached_tokens": 0
+    },
+    "output_tokens": 30,
+    "output_tokens_details": {
+     "reasoning_tokens": 20
+    },
+    "total_tokens": 368
+   },
+   "key": "g18_1",
+   "ref": "empty the trash",
+   "crop_s": 0.013134917011484504,
+   "clip_s": 2.8,
+   "skydive_s": 0.0,
+   "total_s": 4.510386499029119
+  },
+  {
+   "guesses": {
+    "LIPS [big]": [
+     "when you're doing that that's the number",
+     "when you're doing this that's the number",
+     "is when you're doing that that's the number",
+     "is when you're doing this that's the number",
+     "and when you're doing that that's the number"
+    ],
+    "LIPS [flare]": [
+     "wait till you get get stopped",
+     "wait till you get tested up",
+     "wait till you get that stop",
+     "wait till you get get stopper",
+     "wait till you get yes stop"
+    ],
+    "LIPS [braven]": [
+     "why did you do the desktop i",
+     "what did you do to get desktop i",
+     "what did you do to get desktop ns",
+     "when you're doing that desktop you",
+     "why did you do it that's the number i"
+    ]
+   },
+   "local_s": 2.278065708000213,
+   "encode_s": 0.48815579200163484,
+   "search_s": 1.789909915998578,
+   "how": "combined",
+   "text": "go to desktop number one",
+   "cloud_s": 1.980534959002398,
+   "usage": {
+    "input_tokens": 406,
+    "input_tokens_details": {
+     "cache_write_tokens": 0,
+     "cache_write_tokens_details": {
+      "ttl_12h_tokens": 0,
+      "ttl_30m_tokens": 0
+     },
+     "cached_tokens": 0
+    },
+    "output_tokens": 39,
+    "output_tokens_details": {
+     "reasoning_tokens": 28
+    },
+    "total_tokens": 445
+   },
+   "key": "g19_1",
+   "ref": "switch to the other desktop",
+   "crop_s": 0.017622375016799197,
+   "clip_s": 3.84,
+   "skydive_s": 0.0,
+   "total_s": 4.67622304201941
+  },
+  {
+   "guesses": {
+    "LIPS [big]": [
+     "open these ideas for this to happen",
+     "open these ideas for it to happen",
+     "open these ideas for the exam",
+     "open these ideas for things to happen",
+     "open these ideas for us to happen"
+    ],
+    "LIPS [flare]": [
+     "open the sentence for the tap",
+     "open the sentence for this app",
+     "open a sentence for the tap",
+     "open a sentence for this app",
+     "open the sentence for the tab"
+    ],
+    "LIPS [braven]": [
+     "open the sentence for this to happen i",
+     "open the sentence for this app",
+     "open the sentence for this app i",
+     "open the sentence for this to happen",
+     "open the sentence for this happen i"
+    ]
+   },
+   "local_s": 1.5390320000005886,
+   "encode_s": 0.4051029580296017,
+   "search_s": 1.1339290419709869,
+   "how": "combined",
+   "text": "open the settings for this app",
+   "cloud_s": 1.4009727090015076,
+   "usage": {
+    "input_tokens": 399,
+    "input_tokens_details": {
+     "cache_write_tokens": 0,
+     "cache_write_tokens_details": {
+      "ttl_12h_tokens": 0,
+      "ttl_30m_tokens": 0
+     },
+     "cached_tokens": 0
+    },
+    "output_tokens": 10,
+    "output_tokens_details": {
+     "reasoning_tokens": 0
+    },
+    "total_tokens": 409
+   },
+   "key": "g1_1",
+   "ref": "open the settings for this app",
+   "crop_s": 0.016303959011565894,
+   "clip_s": 3.48,
+   "skydive_s": 0.0,
+   "total_s": 3.356308668013662
+  },
+  {
+   "guesses": {
+    "LIPS [big]": [
+     "unsubscribe meaning from this new data",
+     "unsubscribe meaning from this huge data",
+     "unsubscribe meaning from this little data",
+     "unsubscribe meaning from this code data",
+     "unsubscribe meaning from this news data"
+    ],
+    "LIPS [flare]": [
+     "unsubscribe me from this news channel",
+     "unsubscribe me from this newsletter",
+     "unsubscribed me from this news channel",
+     "unsubscribed me from this newsletter",
+     "unsubscribe money from this news channel"
+    ],
+    "LIPS [braven]": [
+     "i subscribe button from this news lesson i",
+     "subscribe button from this news lesson i",
+     "and subscribe button from this news lesson i",
+     "ns subscribe button from this news lesson i",
+     "subscribe button from this news lesson to"
+    ]
+   },
+   "local_s": 2.3966635830001906,
+   "encode_s": 0.45615908299805596,
+   "search_s": 1.9405045000021346,
+   "how": "combined",
+   "text": "unsubscribe me from this newsletter",
+   "cloud_s": 1.828904792026151,
+   "usage": {
+    "input_tokens": 398,
+    "input_tokens_details": {
+     "cache_write_tokens": 0,
+     "cache_write_tokens_details": {
+      "ttl_12h_tokens": 0,
+      "ttl_30m_tokens": 0
+     },
+     "cached_tokens": 0
+    },
+    "output_tokens": 9,
+    "output_tokens_details": {
+     "reasoning_tokens": 0
+    },
+    "total_tokens": 407
+   },
+   "key": "g20_1",
+   "ref": "unsubscribe me from this newsletter",
+   "crop_s": 0.019887125003151596,
+   "clip_s": 4.28,
+   "skydive_s": 0.0,
+   "total_s": 4.6454555000294935
+  },
+  {
+   "guesses": {
+    "LIPS [big]": [
+     "pause the video",
+     "paused the video",
+     "post the video",
+     "post a video",
+     "or pause the video"
+    ],
+    "LIPS [flare]": [
+     "pause the video",
+     "box the video",
+     "box video",
+     "pause video",
+     "post the video"
+    ],
+    "LIPS [braven]": [
+     "post a video of",
+     "post a video a",
+     "post video of",
+     "post a video to",
+     "post video ns"
+    ]
+   },
+   "local_s": 0.8649906660430133,
+   "encode_s": 0.2770355000393465,
+   "search_s": 0.5879551660036668,
+   "how": "combined",
+   "text": "pause the video",
+   "cloud_s": 1.1118712500319816,
+   "usage": {
+    "input_tokens": 347,
+    "input_tokens_details": {
+     "cache_write_tokens": 0,
+     "cache_write_tokens_details": {
+      "ttl_12h_tokens": 0,
+      "ttl_30m_tokens": 0
+     },
+     "cached_tokens": 0
+    },
+    "output_tokens": 7,
+    "output_tokens_details": {
+     "reasoning_tokens": 0
+    },
+    "total_tokens": 354
+   },
+   "key": "g21_1",
+   "ref": "pause the video",
+   "crop_s": 0.011211999983061105,
+   "clip_s": 2.4,
+   "skydive_s": 0.0,
+   "total_s": 2.388073916058056
+  },
+  {
+   "guesses": {
+    "LIPS [big]": [
+     "how much noise do i have left",
+     "how much joy do i have left",
+     "how much coin do i have left",
+     "how much choice do i have left",
+     "how much toy do i have left"
+    ],
+    "LIPS [flare]": [
+     "how much noise do i have left",
+     "so how much noise do i have left",
+     "how much noise do i have loved",
+     "how much toys do i have left",
+     "how much noise do i have after"
+    ],
+    "LIPS [braven]": [
+     "how much noise do i have left to",
+     "how much noise do i have left the",
+     "how much noise do i have left i",
+     "how much noise do i have left ns",
+     "ns how much noise do i have left to"
+    ]
+   },
+   "local_s": 1.2676622089929879,
+   "encode_s": 0.49923383397981524,
+   "search_s": 0.7684283750131726,
+   "how": "combined",
+   "text": "how much noise do i have left",
+   "cloud_s": 1.7798684170120396,
+   "usage": {
+    "input_tokens": 412,
+    "input_tokens_details": {
+     "cache_write_tokens": 0,
+     "cache_write_tokens_details": {
+      "ttl_12h_tokens": 0,
+      "ttl_30m_tokens": 0
+     },
+     "cached_tokens": 0
+    },
+    "output_tokens": 24,
+    "output_tokens_details": {
+     "reasoning_tokens": 11
+    },
+    "total_tokens": 436
+   },
+   "key": "g22_1",
+   "ref": "how much storage do i have left",
+   "crop_s": 0.01859241700731218,
+   "clip_s": 4.0,
+   "skydive_s": 0.0,
+   "total_s": 3.4661230430123395
+  },
+  {
+   "guesses": {
+    "LIPS [big]": [
+     "fill in this form with my address",
+     "fill in this foam with my address",
+     "fill in its form with my address",
+     "fill in the form with my address",
+     "fill in this form one of my addresses"
+    ],
+    "LIPS [flare]": [
+     "very disformed with my address",
+     "fill in this form with my address",
+     "feel it disformed with my address",
+     "feel it is formed with my address",
+     "feeling this form with my address"
+    ],
+    "LIPS [braven]": [
+     "very informed with my address i",
+     "very informed with my hatreds i",
+     "ns very informed with my address i",
+     "feeling informed with my address i",
+     "very informed with my address"
+    ]
+   },
+   "local_s": 1.3377281250432134,
+   "encode_s": 0.4358182090218179,
+   "search_s": 0.9019099160213955,
+   "how": "combined",
+   "text": "fill in this form with my address",
+   "cloud_s": 1.846514000033494,
+   "usage": {
+    "input_tokens": 400,
+    "input_tokens_details": {
+     "cache_write_tokens": 0,
+     "cache_write_tokens_details": {
+      "ttl_12h_tokens": 0,
+      "ttl_30m_tokens": 0
+     },
+     "cached_tokens": 0
+    },
+    "output_tokens": 11,
+    "output_tokens_details": {
+     "reasoning_tokens": 0
+    },
+    "total_tokens": 411
+   },
+   "key": "g23_1",
+   "ref": "fill in this form with my address",
+   "crop_s": 0.019473416003165767,
+   "clip_s": 4.2,
+   "skydive_s": 0.0,
+   "total_s": 3.603715541079873
+  },
+  {
+   "guesses": {
+    "LIPS [big]": [
+     "it's important that this page has a picture",
+     "it's more that this page has a picture",
+     "it's more that this page is a picture",
+     "it's important that this page is a picture",
+     "it's more than this page it's a picture"
+    ],
+    "LIPS [flare]": [
+     "i smoke spice as a beaches",
+     "i smoke spice as a beach",
+     "i smoke space as a beach",
+     "i smoke space as a beaches",
+     "i smoke spanish as a beaches"
+    ],
+    "LIPS [braven]": [
+     "it's more than this speech it's ambition to",
+     "it's more than the speech it's ambition to",
+     "it is more than this speech it is ambition to",
+     "it's more than this beach it's ambition to",
+     "it's more than this speech it is ambition to"
+    ]
+   },
+   "local_s": 1.3745919580105692,
+   "encode_s": 0.4462234580423683,
+   "search_s": 0.9283684999682009,
+   "how": "combined",
+   "text": "export this page as a picture",
+   "cloud_s": 2.4668625839985907,
+   "usage": {
+    "input_tokens": 413,
+    "input_tokens_details": {
+     "cache_write_tokens": 0,
+     "cache_write_tokens_details": {
+      "ttl_12h_tokens": 0,
+      "ttl_30m_tokens": 0
+     },
+     "cached_tokens": 0
+    },
+    "output_tokens": 44,
+    "output_tokens_details": {
+     "reasoning_tokens": 32
+    },
+    "total_tokens": 457
+   },
+   "key": "g24_1",
+   "ref": "export this page as a picture",
+   "crop_s": 0.02098133400431834,
+   "clip_s": 4.48,
+   "skydive_s": 0.0,
+   "total_s": 4.262435876013479
+  },
+  {
+   "guesses": {
+    "LIPS [big]": [
+     "that is the group that i am on my way",
+     "and that is the group that i am on my way",
+     "that's the group that i am on my way",
+     "that is the room that i am on my way",
+     "and that's the group that i am on my way"
+    ],
+    "LIPS [flare]": [
+     "the next group that i am on my wedding",
+     "the next group then i am on my wedding",
+     "next to the group that i am on my wedding",
+     "the next little group that i am on my wedding",
+     "that is the group that i am on my wedding"
+    ],
+    "LIPS [braven]": [
+     "the next group that i am on my way to",
+     "the next group that i am on my way",
+     "ns the next group that i am on my way to",
+     "ns against the group that i am on my way to",
+     "ns against the group that i am on my way"
+    ]
+   },
+   "local_s": 1.074830416997429,
+   "encode_s": 0.4377191670355387,
+   "search_s": 0.6371112499618903,
+   "how": "combined",
+   "text": "text the group that i am on my way",
+   "cloud_s": 1.9166688330005854,
+   "usage": {
+    "input_tokens": 449,
+    "input_tokens_details": {
+     "cache_write_tokens": 0,
+     "cache_write_tokens_details": {
+      "ttl_12h_tokens": 0,
+      "ttl_30m_tokens": 0
+     },
+     "cached_tokens": 0
+    },
+    "output_tokens": 28,
+    "output_tokens_details": {
+     "reasoning_tokens": 13
+    },
+    "total_tokens": 477
+   },
+   "key": "g25_1",
+   "ref": "text the group that i am on my way",
+   "crop_s": 0.01902183299534954,
+   "clip_s": 4.08,
+   "skydive_s": 0.0,
+   "total_s": 3.410521082993364
+  },
+  {
+   "guesses": {
+    "LIPS [big]": [
+     "great calendar defends horticulture within the entire team",
+     "great calendar defends horticulture with the entire team",
+     "great calendar defends horticulture with this entire team",
+     "great calendar defends horticulture within this entire team",
+     "grant getting to the vet or the luxury within the entire team"
+    ],
+    "LIPS [flare]": [
+     "christ can't defend or lunch when it is a child's team",
+     "christ can't defend or luxury when it is at a time",
+     "christ can't defend or lunch when it is a child's time",
+     "christ can't defend or lunch when it is a child's name",
+     "christ can't defend or luxury when it is at time"
+    ],
+    "LIPS [braven]": [
+     "the right cannot defend or nudge what it is exactly deemed a",
+     "the right cannot defend or nurture what it is exactly deemed a",
+     "the right cannot defend or nudge what it is exactly deemed",
+     "grace cannot defend or nudge what it is exactly deemed a",
+     "grace cannot defend or nurture what it is exactly deemed a"
+    ]
+   },
+   "local_s": 1.8319171250332147,
+   "encode_s": 0.7726975830155425,
+   "search_s": 1.0592195420176722,
+   "how": "combined",
+   "text": "create a calendar event for lunch with the entire team",
+   "cloud_s": 1.7679663749877363,
+   "usage": {
+    "input_tokens": 466,
+    "input_tokens_details": {
+     "cache_write_tokens": 0,
+     "cache_write_tokens_details": {
+      "ttl_12h_tokens": 0,
+      "ttl_30m_tokens": 0
+     },
+     "cached_tokens": 0
+    },
+    "output_tokens": 29,
+    "output_tokens_details": {
+     "reasoning_tokens": 13
+    },
+    "total_tokens": 495
+   },
+   "key": "g26_1",
+   "ref": "create a calendar event called lunch with the design team",
+   "crop_s": 0.037902458978351206,
+   "clip_s": 7.76,
+   "skydive_s": 0.0,
+   "total_s": 4.037785958999303
+  },
+  {
+   "guesses": {
+    "LIPS [big]": [
+     "search the web for best noise cancellation headphones",
+     "search the wipe for best noise cancellation headphones",
+     "to search the web for best noise cancellation headphones",
+     "search the web for best noise cancellation iphones",
+     "search the web for best noise cancellation and phones"
+    ],
+    "LIPS [flare]": [
+     "search the web for best noise cancellation and evolution",
+     "search the web for best noise cancellation and volunteer",
+     "search the web for best noise cancellation and revolution",
+     "search the web for best noise cancellation and volume",
+     "surgery webb for best noise cancellation and volume"
+    ],
+    "LIPS [braven]": [
+     "the short web for best noise cancellation headphones the",
+     "shorten the web for best noise cancellation headphones the",
+     "shortened the web for best noise cancellation headphones the",
+     "short to the web for best noise cancellation headphones the",
+     "short to the web for best noise cancellation headphones i"
+    ]
+   },
+   "local_s": 1.7852114170091227,
+   "encode_s": 0.5877503330120817,
+   "search_s": 1.197461083997041,
+   "how": "combined",
+   "text": "search the web for best noise cancellation headphones",
+   "cloud_s": 1.5689885829924606,
+   "usage": {
+    "input_tokens": 434,
+    "input_tokens_details": {
+     "cache_write_tokens": 0,
+     "cache_write_tokens_details": {
+      "ttl_12h_tokens": 0,
+      "ttl_30m_tokens": 0
+     },
+     "cached_tokens": 0
+    },
+    "output_tokens": 12,
+    "output_tokens_details": {
+     "reasoning_tokens": 0
+    },
+    "total_tokens": 446
+   },
+   "key": "g27_1",
+   "ref": "search the web for the best noise cancelling headphones",
+   "crop_s": 0.028138041991041973,
+   "clip_s": 6.0,
+   "skydive_s": 0.0,
+   "total_s": 3.782338041992625
+  },
+  {
+   "guesses": {
+    "LIPS [big]": [
+     "write a short note that says for the best on sunday",
+     "write a short note that says 14 minutes on sunday",
+     "write a short note that says 14 the best on sunday",
+     "write a short note that says 40 minutes on sunday",
+     "write a short note that says 14 the best on the sunday"
+    ],
+    "LIPS [flare]": [
+     "quiet controlled load exceeds water depends on sunday",
+     "quiet controlled glue that says water depends on sunday",
+     "quiet controlled note exceeds water depends on sunday",
+     "crying controlled load exceeds water depends on sunday",
+     "quiet controlled note that says water depends on sunday"
+    ],
+    "LIPS [braven]": [
+     "the right control the nuke that exists water depends on the sunday i",
+     "the right control the nuke that exists water depends on the sunday you",
+     "the right control the nuke that exists water depends on sunday i",
+     "the right control the nuke that exists water depends on sunday you",
+     "the right control the nuke that exists water the beds on the sunday i"
+    ]
+   },
+   "local_s": 3.6921107500093058,
+   "encode_s": 0.9365977920242585,
+   "search_s": 2.7555129579850473,
+   "how": "combined",
+   "text": "write a short note that says water the plants on sunday",
+   "cloud_s": 1.4323810419882648,
+   "usage": {
+    "input_tokens": 469,
+    "input_tokens_details": {
+     "cache_write_tokens": 0,
+     "cache_write_tokens_details": {
+      "ttl_12h_tokens": 0,
+      "ttl_30m_tokens": 0
+     },
+     "cached_tokens": 0
+    },
+    "output_tokens": 26,
+    "output_tokens_details": {
+     "reasoning_tokens": 9
+    },
+    "total_tokens": 495
+   },
+   "key": "g28_1",
+   "ref": "write a short note that says water the plants on sunday",
+   "crop_s": 0.03426695798407309,
+   "clip_s": 7.36,
+   "skydive_s": 0.0,
+   "total_s": 5.558758749981644
+  },
+  {
+   "guesses": {
+    "LIPS [big]": [
+     "but i couldn't come and say this is exactly what i needed",
+     "but i couldn't come and say this is exactly what i did",
+     "but i couldn't come in the day this is exactly what i needed",
+     "but i couldn't come in and say this is exactly what i needed",
+     "but i couldn't come in and say this is exactly what i did"
+    ],
+    "LIPS [flare]": [
+     "both the commons say this is exactly what i needed",
+     "both the comments say this is exactly what i needed",
+     "both comments say this is exactly what i needed",
+     "beyond the common design is exactly what i needed",
+     "but only the common design is this exactly what i needed"
+    ],
+    "LIPS [braven]": [
+     "build common design is exactly what i needed i",
+     "build common design is exactly what i needed",
+     "build common design it's exactly what i needed i",
+     "build common design and just exactly what i needed i",
+     "build common design it is exactly what i needed i"
+    ]
+   },
+   "local_s": 1.1256071659736335,
+   "encode_s": 0.5141578749753535,
+   "search_s": 0.61144929099828,
+   "how": "combined",
+   "text": "post a comment saying this is exactly what i needed",
+   "cloud_s": 1.6084329170407727,
+   "usage": {
+    "input_tokens": 458,
+    "input_tokens_details": {
+     "cache_write_tokens": 0,
+     "cache_write_tokens_details": {
+      "ttl_12h_tokens": 0,
+      "ttl_30m_tokens": 0
+     },
+     "cached_tokens": 0
+    },
+    "output_tokens": 30,
+    "output_tokens_details": {
+     "reasoning_tokens": 14
+    },
+    "total_tokens": 488
+   },
+   "key": "g29_1",
+   "ref": "post a comment saying this is exactly what i needed",
+   "crop_s": 0.025335040991194546,
+   "clip_s": 5.4,
+   "skydive_s": 0.0,
+   "total_s": 3.1593751240056007
+  },
+  {
+   "guesses": {
+    "LIPS [big]": [
+     "thank you",
+     "thank you very much",
+     "thank you for watching",
+     "thank you very much for watching",
+     "i'm going to do it again"
+    ],
+    "LIPS [flare]": [
+     "fatty fatty yellow easily",
+     "fatty fatty yellowy second",
+     "fatty fatty yellowly sucking",
+     "fatty fatty yellowy sucker",
+     "fatty fatty yellow eastern"
+    ],
+    "LIPS [braven]": [
+     "finally found a yellow in the sunlight i",
+     "finally found a yellow in the sunday i",
+     "finally found a yellow in a sunday i",
+     "finally found a yellow in the sun a",
+     "finally followed i can download it in a second i"
+    ]
+   },
+   "local_s": 1.098319667042233,
+   "encode_s": 0.4869913750444539,
+   "search_s": 0.6113282919977792,
+   "how": "combined",
+   "text": "find me a photo of a yellow sunset",
+   "cloud_s": 2.3870844999910332,
+   "usage": {
+    "input_tokens": 387,
+    "input_tokens_details": {
+     "cache_write_tokens": 0,
+     "cache_write_tokens_details": {
+      "ttl_12h_tokens": 0,
+      "ttl_30m_tokens": 0
+     },
+     "cached_tokens": 0
+    },
+    "output_tokens": 41,
+    "output_tokens_details": {
+     "reasoning_tokens": 27
+    },
+    "total_tokens": 428
+   },
+   "key": "g2_1",
+   "ref": "find the file i downloaded yesterday",
+   "crop_s": 0.023854041995946318,
+   "clip_s": 5.12,
+   "skydive_s": 0.0,
+   "total_s": 3.9092582090292125
+  },
+  {
+   "guesses": {
+    "LIPS [big]": [
+     "that means aluminum black for it to be shepherd",
+     "that means aluminum black for a spring shepherd",
+     "that means almond and black for it to be shepherd",
+     "that means aluminum black for it to be shepard",
+     "that means almond and black for it to be shepard"
+    ],
+    "LIPS [flare]": [
+     "it means urban black for the spring triple",
+     "it means urban black for the spirit jumper",
+     "it means urban black for a spring triple",
+     "it means urban pack for the spring triple",
+     "it means opening black for the spring triple"
+    ],
+    "LIPS [braven]": [
+     "name is urman black for the spring shepherd i",
+     "name is herman black for the spring shepherd i",
+     "name is urman black for a spring shepherd i",
+     "name is the home in the black for the spring shepherd i",
+     "name is herman and black for the spring shepherd i"
+    ]
+   },
+   "local_s": 1.4747902090311982,
+   "encode_s": 0.6466380420024507,
+   "search_s": 0.8281521670287475,
+   "how": "combined",
+   "text": "find me a black german shepherd",
+   "cloud_s": 3.5782453329884447,
+   "usage": {
+    "input_tokens": 439,
+    "input_tokens_details": {
+     "cache_write_tokens": 0,
+     "cache_write_tokens_details": {
+      "ttl_12h_tokens": 0,
+      "ttl_30m_tokens": 0
+     },
+     "cached_tokens": 0
+    },
+    "output_tokens": 84,
+    "output_tokens_details": {
+     "reasoning_tokens": 72
+    },
+    "total_tokens": 523
+   },
+   "key": "g30_1",
+   "ref": "name this document plan for the spring trip",
+   "crop_s": 0.03221987499273382,
+   "clip_s": 6.92,
+   "skydive_s": 0.0,
+   "total_s": 5.485255417012377
+  },
+  {
+   "guesses": {
+    "LIPS [big]": [
+     "i will be working from home on thursday",
+     "i will be working from home another day",
+     "i will be walking from home on thursday",
+     "i will be worried from home on thursday",
+     "i will be running from home on thursday"
+    ],
+    "LIPS [flare]": [
+     "i will be working from home on thursday",
+     "i will be walking from home on thursday",
+     "i will be working from oma on thursday",
+     "i will be working from loma on thursday",
+     "i will be working from home on a thursday"
+    ],
+    "LIPS [braven]": [
+     "i will be working from home on thursday to",
+     "i will be working from home on thursday lg",
+     "i will be working from home on a thursday to",
+     "i will be working from home on a thursday lg",
+     "i will be working from home on thursday and"
+    ]
+   },
+   "local_s": 1.0891256660106592,
+   "encode_s": 0.4523953750031069,
+   "search_s": 0.6367302910075523,
+   "how": "combined",
+   "text": "i will be working from home on thursday",
+   "cloud_s": 1.5815348750329576,
+   "usage": {
+    "input_tokens": 443,
+    "input_tokens_details": {
+     "cache_write_tokens": 0,
+     "cache_write_tokens_details": {
+      "ttl_12h_tokens": 0,
+      "ttl_30m_tokens": 0
+     },
+     "cached_tokens": 0
+    },
+    "output_tokens": 13,
+    "output_tokens_details": {
+     "reasoning_tokens": 0
+    },
+    "total_tokens": 456
+   },
+   "key": "g31_1",
+   "ref": "i will be working from home on thursday",
+   "crop_s": 0.020766833011293784,
+   "clip_s": 4.48,
+   "skydive_s": 0.0,
+   "total_s": 3.0914273740549105
+  },
+  {
+   "guesses": {
+    "LIPS [big]": [
+     "we have the arrow up here here",
+     "we have the arrow up and down here",
+     "we have the arrow up here here here",
+     "we have the hour up here here here",
+     "we have the arrow up in the air"
+    ],
+    "LIPS [flare]": [
+     "we have the arrow hyperia",
+     "we have the arrow lip here here",
+     "we have the arrow limp here here",
+     "we have the aerial hyperia",
+     "we have the aerial limp here here"
+    ],
+    "LIPS [braven]": [
+     "we have the owl up in your ear to",
+     "we have the owl up in your hair lg",
+     "we have the owl up in your hair we",
+     "we have an hour up in your ear to",
+     "we have the hour up in your ear to"
+    ]
+   },
+   "local_s": 0.9606109589803964,
+   "encode_s": 0.461741000006441,
+   "search_s": 0.49886995897395536,
+   "how": "combined",
+   "text": "we have the arrow up here",
+   "cloud_s": 1.4871754170162603,
+   "usage": {
+    "input_tokens": 417,
+    "input_tokens_details": {
+     "cache_write_tokens": 0,
+     "cache_write_tokens_details": {
+      "ttl_12h_tokens": 0,
+      "ttl_30m_tokens": 0
+     },
+     "cached_tokens": 0
+    },
+    "output_tokens": 10,
+    "output_tokens_details": {
+     "reasoning_tokens": 0
+    },
+    "total_tokens": 427
+   },
+   "key": "g32_1",
+   "ref": "could we have our call a bit earlier",
+   "crop_s": 0.02200383401941508,
+   "clip_s": 4.8,
+   "skydive_s": 0.0,
+   "total_s": 2.8697902100160717
+  },
+  {
+   "guesses": {
+    "LIPS [big]": [
+     "happy birthday i hope you have a wonderful day",
+     "happy birthday i hope you'll have a wonderful day",
+     "happy birthday i hope you will have a wonderful day",
+     "happy morning i hope you have a wonderful day",
+     "happy birthday i hope you have wonderful day"
+    ],
+    "LIPS [flare]": [
+     "happy morning i hope you have a wonderful day",
+     "happy birthday i hope you have a wonderful day",
+     "happy morning i hope to have a wonderful day",
+     "happy birthday i hope to have a wonderful day",
+     "happy birthday and hope to have a wonderful day"
+    ],
+    "LIPS [braven]": [
+     "happy birthday at home you have a wonderful day ns",
+     "happy birthday at home you have a wonderful day i",
+     "happy birthday at home you have a wonderful day thank you",
+     "happy birthday at home you have a wonderful day lg",
+     "happy birthday at home you have a wonderful day to"
+    ]
+   },
+   "local_s": 1.1754722920013592,
+   "encode_s": 0.4664819589816034,
+   "search_s": 0.7089903330197558,
+   "how": "combined",
+   "text": "happy birthday i hope you have a wonderful day",
+   "cloud_s": 1.2596345840138383,
+   "usage": {
+    "input_tokens": 441,
+    "input_tokens_details": {
+     "cache_write_tokens": 0,
+     "cache_write_tokens_details": {
+      "ttl_12h_tokens": 0,
+      "ttl_30m_tokens": 0
+     },
+     "cached_tokens": 0
+    },
+    "output_tokens": 13,
+    "output_tokens_details": {
+     "reasoning_tokens": 0
+    },
+    "total_tokens": 454
+   },
+   "key": "g33_1",
+   "ref": "happy birthday i hope you have a wonderful day",
+   "crop_s": 0.02185858300072141,
+   "clip_s": 4.72,
+   "skydive_s": 0.0,
+   "total_s": 2.856965459015919
+  },
+  {
+   "guesses": {
+    "LIPS [big]": [
+     "i'm making the journey of life by the end of the week",
+     "i'm back on the journey of life by the end of the week",
+     "i'm back in the journey of life by the end of the week",
+     "combining the journey of life by the end of the week",
+     "and i'm back on the journey of life by the end of the week"
+    ],
+    "LIPS [flare]": [
+     "the package should arrive by the end of a week",
+     "the package should arrive by the end of the week",
+     "the back should arrive by the end of a week",
+     "the back should arrive by the end of the week",
+     "the baggage should arrive by the end of the week"
+    ],
+    "LIPS [braven]": [
+     "companion should arrive by the end of a week the",
+     "companion should arrive by the end of a week i",
+     "companion should arrive by the end of a week ns",
+     "companion should arrive by the end of a week and",
+     "companion should arrive by the end of the week the"
+    ]
+   },
+   "local_s": 1.2178445410099812,
+   "encode_s": 0.4585522909765132,
+   "search_s": 0.759292250033468,
+   "how": "combined",
+   "text": "the package should arrive by the end of the week",
+   "cloud_s": 1.0296727909590118,
+   "usage": {
+    "input_tokens": 463,
+    "input_tokens_details": {
+     "cache_write_tokens": 0,
+     "cache_write_tokens_details": {
+      "ttl_12h_tokens": 0,
+      "ttl_30m_tokens": 0
+     },
+     "cached_tokens": 0
+    },
+    "output_tokens": 14,
+    "output_tokens_details": {
+     "reasoning_tokens": 0
+    },
+    "total_tokens": 477
+   },
+   "key": "g34_1",
+   "ref": "the package should arrive by the end of the week",
+   "crop_s": 0.019857166975270957,
+   "clip_s": 4.44,
+   "skydive_s": 0.0,
+   "total_s": 2.667374498944264
+  },
+  {
+   "guesses": {
+    "LIPS [big]": [
+     "i am not sure yet but i will let you know soon",
+     "i am not sure yet but i will let you go soon",
+     "i am not sure yet but i will let you know",
+     "i am not sure yet but i will let you know too",
+     "i am not sure yet but i will let you know the truth"
+    ],
+    "LIPS [flare]": [
+     "i am not sure yet but i will let you go to school",
+     "i am not sure yet but i will let you know the school",
+     "i am not sure yet but i will let you go to",
+     "i am not sure yet but i will let you know",
+     "i am not sure yet but i will let you know in school"
+    ],
+    "LIPS [braven]": [
+     "i am not sure yet but i would like to know too",
+     "i am not sure yet but i will let you know too",
+     "i am not sure yet but i would like to know too i",
+     "ns i am not sure yet but i would like to know too",
+     "ns i am not sure yet but i will let you know too"
+    ]
+   },
+   "local_s": 2.072950250003487,
+   "encode_s": 0.6515215000254102,
+   "search_s": 1.4214287499780767,
+   "how": "combined",
+   "text": "i am not sure yet but i will let you know soon",
+   "cloud_s": 1.548911458987277,
+   "usage": {
+    "input_tokens": 485,
+    "input_tokens_details": {
+     "cache_write_tokens": 0,
+     "cache_write_tokens_details": {
+      "ttl_12h_tokens": 0,
+      "ttl_30m_tokens": 0
+     },
+     "cached_tokens": 0
+    },
+    "output_tokens": 16,
+    "output_tokens_details": {
+     "reasoning_tokens": 0
+    },
+    "total_tokens": 501
+   },
+   "key": "g35_1",
+   "ref": "i am not sure yet but i will let you know soon",
+   "crop_s": 0.027460999990580603,
+   "clip_s": 5.96,
+   "skydive_s": 0.0,
+   "total_s": 4.049322708981345
+  },
+  {
+   "guesses": {
+    "LIPS [big]": [
+     "but remember you're locking the door when you leave",
+     "but remember you're locking your door when you leave",
+     "but remember you're not in control when you leave",
+     "but remember you're not in control where you live",
+     "but remember you're locked in the door when you leave"
+    ],
+    "LIPS [flare]": [
+     "please remember to knock the door when you leave",
+     "please remember to knock on the door when you leave",
+     "please remember to knock the store when you leave",
+     "please remember to target the door when you leave",
+     "please remember to knock the door while you leave"
+    ],
+    "LIPS [braven]": [
+     "but remember your color is all where you live thank you",
+     "but remember your colors or where you live",
+     "but remember your color is all where you live thank you ns",
+     "but remember your color is all where you live i",
+     "but remember your color is all where you live"
+    ]
+   },
+   "local_s": 1.2172489169752225,
+   "encode_s": 0.5620536669739522,
+   "search_s": 0.6551952500012703,
+   "how": "combined",
+   "text": "please remember to lock the door when you leave",
+   "cloud_s": 1.21193679200951,
+   "usage": {
+    "input_tokens": 442,
+    "input_tokens_details": {
+     "cache_write_tokens": 0,
+     "cache_write_tokens_details": {
+      "ttl_12h_tokens": 0,
+      "ttl_30m_tokens": 0
+     },
+     "cached_tokens": 0
+    },
+    "output_tokens": 13,
+    "output_tokens_details": {
+     "reasoning_tokens": 0
+    },
+    "total_tokens": 455
+   },
+   "key": "g36_1",
+   "ref": "please remember to lock the door when you leave",
+   "crop_s": 0.025513083004625514,
+   "clip_s": 5.48,
+   "skydive_s": 0.0,
+   "total_s": 2.854698791989358
+  },
+  {
+   "guesses": {
+    "LIPS [big]": [
+     "it was right to meet you at the conference",
+     "i was ready to meet you at the conference",
+     "it was right to meet you at the cover",
+     "it was right to meet you at a conference",
+     "it was right to meet you at the comfort"
+    ],
+    "LIPS [flare]": [
+     "he was ready to meet you at the convert",
+     "i was ready to meet you at the convert",
+     "it was ready to meet you at the convert",
+     "i was ready to meet you at a good voice",
+     "he was ready to meet you at a good voice"
+    ],
+    "LIPS [braven]": [
+     "it was right to meet you at the convert i",
+     "it was right to meet you at convert the",
+     "it was right to meet you at the convert the",
+     "it was right to meet you at a convert i",
+     "it was right to meet you at the convert of"
+    ]
+   },
+   "local_s": 1.0410997919971123,
+   "encode_s": 0.43558587500592694,
+   "search_s": 0.6055139169911854,
+   "how": "combined",
+   "text": "it was great to meet you at the conference",
+   "cloud_s": 1.5441084579797462,
+   "usage": {
+    "input_tokens": 441,
+    "input_tokens_details": {
+     "cache_write_tokens": 0,
+     "cache_write_tokens_details": {
+      "ttl_12h_tokens": 0,
+      "ttl_30m_tokens": 0
+     },
+     "cached_tokens": 0
+    },
+    "output_tokens": 13,
+    "output_tokens_details": {
+     "reasoning_tokens": 0
+    },
+    "total_tokens": 454
+   },
+   "key": "g37_1",
+   "ref": "it was great to meet you at the conference",
+   "crop_s": 0.01926783300586976,
+   "clip_s": 4.24,
+   "skydive_s": 0.0,
+   "total_s": 3.004476082982728
+  },
+  {
+   "guesses": {
+    "LIPS [big]": [
+     "we are almost killed involving it",
+     "we're almost killed off in the end",
+     "we are almost killed involving that",
+     "we're almost there involving it",
+     "we're almost killed involving it"
+    ],
+    "LIPS [flare]": [
+     "weighing almost calories for every day",
+     "weighing almost calorie for every day",
+     "weighing almost calories of coffee again",
+     "weighing almost calories of coffee that",
+     "weighing almost calories of coffee cut"
+    ],
+    "LIPS [braven]": [
+     "when i almost got involved again",
+     "ns when i almost got involved again",
+     "ns when i almost got out involved again",
+     "when i almost got out involved again",
+     "when i almost got her involved again"
+    ]
+   },
+   "local_s": 1.045396665984299,
+   "encode_s": 0.4607458329992369,
+   "search_s": 0.5846508329850622,
+   "how": "combined",
+   "text": "how many calories are in a cup of coffee",
+   "cloud_s": 2.2351999589591287,
+   "usage": {
+    "input_tokens": 394,
+    "input_tokens_details": {
+     "cache_write_tokens": 0,
+     "cache_write_tokens_details": {
+      "ttl_12h_tokens": 0,
+      "ttl_30m_tokens": 0
+     },
+     "cached_tokens": 0
+    },
+    "output_tokens": 55,
+    "output_tokens_details": {
+     "reasoning_tokens": 40
+    },
+    "total_tokens": 449
+   },
+   "key": "g38_1",
+   "ref": "we are almost out of coffee again",
+   "crop_s": 0.02035216600052081,
+   "clip_s": 4.36,
+   "skydive_s": 0.0,
+   "total_s": 3.7009487909439485
+  },
+  {
+   "guesses": {
+    "LIPS [big]": [
+     "i have detached the report you ask for",
+     "i have detached the report as it falls",
+     "i have detached the report to you as the fall",
+     "i have detached the report to us in the fall",
+     "i have detached the report to you guys in the fall"
+    ],
+    "LIPS [flare]": [
+     "i have attached a report to last fall",
+     "i have attached a report to the last fall",
+     "i have attached a report across the fall",
+     "i have attached a report arising fall",
+     "i have attached the report to last fall"
+    ],
+    "LIPS [braven]": [
+     "i have attached the report to last fall",
+     "ns i have attached the report to last fall",
+     "ns i have attached the report to us the fall",
+     "i have attached the report to last fall i",
+     "i have attached the report to us the fall"
+    ]
+   },
+   "local_s": 1.3353852500440553,
+   "encode_s": 0.5644585000118241,
+   "search_s": 0.7709267500322312,
+   "how": "combined",
+   "text": "i have attached the report you asked for",
+   "cloud_s": 1.6303583330009133,
+   "usage": {
+    "input_tokens": 432,
+    "input_tokens_details": {
+     "cache_write_tokens": 0,
+     "cache_write_tokens_details": {
+      "ttl_12h_tokens": 0,
+      "ttl_30m_tokens": 0
+     },
+     "cached_tokens": 0
+    },
+    "output_tokens": 23,
+    "output_tokens_details": {
+     "reasoning_tokens": 9
+    },
+    "total_tokens": 455
+   },
+   "key": "g39_1",
+   "ref": "i have attached the report you asked for",
+   "crop_s": 0.02477954200003296,
+   "clip_s": 5.52,
+   "skydive_s": 0.0,
+   "total_s": 3.3905231250450014
+  },
+  {
+   "guesses": {
+    "LIPS [big]": [
+     "making this video for today",
+     "making this video for you guys",
+     "making this video for screen",
+     "making this video for two days",
+     "making this video for a screen"
+    ],
+    "LIPS [flare]": [
+     "make it a sweet phone sweet",
+     "maintenance window for sweat",
+     "making this video for sweden",
+     "maintenance window for sweet",
+     "maintenance within 420"
+    ],
+    "LIPS [braven]": [
+     "making this video for sweden",
+     "making this video for sways",
+     "making this video for straight",
+     "making this video for sweden lg",
+     "making this video for sweet"
+    ]
+   },
+   "local_s": 0.7893652920029126,
+   "encode_s": 0.3854872080264613,
+   "search_s": 0.4038780839764513,
+   "how": "combined",
+   "text": "make this video full screen",
+   "cloud_s": 1.3787807089975104,
+   "usage": {
+    "input_tokens": 381,
+    "input_tokens_details": {
+     "cache_write_tokens": 0,
+     "cache_write_tokens_details": {
+      "ttl_12h_tokens": 0,
+      "ttl_30m_tokens": 0
+     },
+     "cached_tokens": 0
+    },
+    "output_tokens": 9,
+    "output_tokens_details": {
+     "reasoning_tokens": 0
+    },
+    "total_tokens": 390
+   },
+   "key": "g3_1",
+   "ref": "make this window full screen",
+   "crop_s": 0.015698583010816947,
+   "clip_s": 3.36,
+   "skydive_s": 0.0,
+   "total_s": 2.58384458401124
+  },
+  {
+   "guesses": {
+    "LIPS [big]": [
+     "do you want to grab the heavy water",
+     "do you want to remedy every word",
+     "do you want to grab the half of the world",
+     "do you want to ramp it in after work",
+     "do you want to ramp it in afterward"
+    ],
+    "LIPS [flare]": [
+     "do you want to grab tea everywhere",
+     "do you want to ramsey everywhere",
+     "do you want to grab the tea everywhere",
+     "do you want to rape tea everywhere",
+     "do you want to wrap tea everywhere"
+    ],
+    "LIPS [braven]": [
+     "you want to grab tea out of the water",
+     "you want to grab tea out of the water you",
+     "you want to grab tea out of the water to",
+     "ns you want to grab tea out of the water",
+     "do you want to grab tea out of the water"
+    ]
+   },
+   "local_s": 1.1731478750007227,
+   "encode_s": 0.4570569160277955,
+   "search_s": 0.7160909589729272,
+   "how": "combined",
+   "text": "do you want to grab tea after work",
+   "cloud_s": 1.6154308330151252,
+   "usage": {
+    "input_tokens": 427,
+    "input_tokens_details": {
+     "cache_write_tokens": 0,
+     "cache_write_tokens_details": {
+      "ttl_12h_tokens": 0,
+      "ttl_30m_tokens": 0
+     },
+     "cached_tokens": 0
+    },
+    "output_tokens": 12,
+    "output_tokens_details": {
+     "reasoning_tokens": 0
+    },
+    "total_tokens": 439
+   },
+   "key": "g40_1",
+   "ref": "do you want to grab dinner after work",
+   "crop_s": 0.020705959002953023,
+   "clip_s": 4.48,
+   "skydive_s": 0.0,
+   "total_s": 3.209284667018801
+  },
+  {
+   "guesses": {
+    "LIPS [big]": [
+     "there is no verification for that",
+     "there's no verification for that",
+     "there's a lot of verification for that",
+     "there's a lot of verification for that one",
+     "it's not a verification for that"
+    ],
+    "LIPS [flare]": [
+     "turned off notifications for an hour",
+     "turn off notifications for an hour",
+     "turns off notifications for an hour",
+     "turning off notifications for an hour",
+     "turned off notification for an hour"
+    ],
+    "LIPS [braven]": [
+     "these are field notifications for cairo",
+     "these are field notifications for carol",
+     "these are field notifications for the cairo",
+     "it says our field vacations for cairo",
+     "it says our field notifications for cairo"
+    ]
+   },
+   "local_s": 1.034768833022099,
+   "encode_s": 0.41930683300597593,
+   "search_s": 0.6154620000161231,
+   "how": "combined",
+   "text": "turn off notifications for an hour",
+   "cloud_s": 1.2781971659860574,
+   "usage": {
+    "input_tokens": 396,
+    "input_tokens_details": {
+     "cache_write_tokens": 0,
+     "cache_write_tokens_details": {
+      "ttl_12h_tokens": 0,
+      "ttl_30m_tokens": 0
+     },
+     "cached_tokens": 0
+    },
+    "output_tokens": 10,
+    "output_tokens_details": {
+     "reasoning_tokens": 0
+    },
+    "total_tokens": 406
+   },
+   "key": "g4_1",
+   "ref": "turn off notifications for an hour",
+   "crop_s": 0.018857916991692036,
+   "clip_s": 4.08,
+   "skydive_s": 0.0,
+   "total_s": 2.7318239159998483
+  },
+  {
+   "guesses": {
+    "LIPS [big]": [
+     "so many men are worried about",
+     "so many men are waiting about",
+     "so many men are reading about",
+     "so many men are writing about",
+     "so many men are worrying about"
+    ],
+    "LIPS [flare]": [
+     "show me my credit in the mouth",
+     "show me my credit in the mouse",
+     "show me my credit smiles",
+     "show me my credit smells",
+     "show me my acquaintance about"
+    ],
+    "LIPS [braven]": [
+     "show me my hair wearing an email and",
+     "show me my hair wearing an email i",
+     "show me my hair wearing an email a",
+     "show me my hair writing an email a",
+     "show me my air wearing an email and"
+    ]
+   },
+   "local_s": 0.9158570420113392,
+   "encode_s": 0.3867522500222549,
+   "search_s": 0.5291047919890843,
+   "how": "combined",
+   "text": "show me my unread emails",
+   "cloud_s": 2.1222119579906575,
+   "usage": {
+    "input_tokens": 399,
+    "input_tokens_details": {
+     "cache_write_tokens": 0,
+     "cache_write_tokens_details": {
+      "ttl_12h_tokens": 0,
+      "ttl_30m_tokens": 0
+     },
+     "cached_tokens": 0
+    },
+    "output_tokens": 34,
+    "output_tokens_details": {
+     "reasoning_tokens": 23
+    },
+    "total_tokens": 433
+   },
+   "key": "g5_1",
+   "ref": "show me my unread emails",
+   "crop_s": 0.016789459012215957,
+   "clip_s": 3.64,
+   "skydive_s": 0.0,
+   "total_s": 3.4548584590142126
+  },
+  {
+   "guesses": {
+    "LIPS [big]": [
+     "zoom out so i can see how major",
+     "zoom out so i can see the home page",
+     "zoom out so i can see that on page",
+     "zoom out so i can see the homepage",
+     "zoom out so i can't see the home page"
+    ],
+    "LIPS [flare]": [
+     "zoom out so i can see the homepage",
+     "zoom out so i can see the home page",
+     "zoom out so i get to see the homepage",
+     "to zoom out so i can see the homepage",
+     "zoom house so i can see the homepage"
+    ],
+    "LIPS [braven]": [
+     "zoom out so i can see the homepage the",
+     "zoom out so i can see the home page i",
+     "zoom out so i can see the homepage i",
+     "ns zoom out so i can see the home page i",
+     "zoom out so i can see the whole page i"
+    ]
+   },
+   "local_s": 1.1369743749964982,
+   "encode_s": 0.43938037496991456,
+   "search_s": 0.6975940000265837,
+   "how": "combined",
+   "text": "zoom out so i can see the whole page",
+   "cloud_s": 1.3114686670014635,
+   "usage": {
+    "input_tokens": 435,
+    "input_tokens_details": {
+     "cache_write_tokens": 0,
+     "cache_write_tokens_details": {
+      "ttl_12h_tokens": 0,
+      "ttl_30m_tokens": 0
+     },
+     "cached_tokens": 0
+    },
+    "output_tokens": 13,
+    "output_tokens_details": {
+     "reasoning_tokens": 0
+    },
+    "total_tokens": 448
+   },
+   "key": "g6_1",
+   "ref": "zoom out so i can see the whole page",
+   "crop_s": 0.02090508400578983,
+   "clip_s": 4.44,
+   "skydive_s": 0.0,
+   "total_s": 2.8693481260037514
+  },
+  {
+   "guesses": {
+    "LIPS [big]": [
+     "i got the first second",
+     "i like the first the second",
+     "i got the first sentence",
+     "i like the first and second",
+     "i like the first second"
+    ],
+    "LIPS [flare]": [
+     "i got the first second",
+     "i got the first section",
+     "i got the first sentence",
+     "i get the first second",
+     "i cut the first second"
+    ],
+    "LIPS [braven]": [
+     "i got converted a second to",
+     "i can convert the sentence i",
+     "ns i got converted a second to",
+     "ns i can convert the sentence i",
+     "i can convert the sentence to"
+    ]
+   },
+   "local_s": 0.9094747499912046,
+   "encode_s": 0.4254667080240324,
+   "search_s": 0.4840080419671722,
+   "how": "combined",
+   "text": "highlight the first sentence",
+   "cloud_s": 1.5910541249904782,
+   "usage": {
+    "input_tokens": 384,
+    "input_tokens_details": {
+     "cache_write_tokens": 0,
+     "cache_write_tokens_details": {
+      "ttl_12h_tokens": 0,
+      "ttl_30m_tokens": 0
+     },
+     "cached_tokens": 0
+    },
+    "output_tokens": 8,
+    "output_tokens_details": {
+     "reasoning_tokens": 0
+    },
+    "total_tokens": 392
+   },
+   "key": "g7_1",
+   "ref": "highlight the first sentence",
+   "crop_s": 0.01733366699772887,
+   "clip_s": 3.76,
+   "skydive_s": 0.0,
+   "total_s": 2.9178625419794115
+  },
+  {
+   "guesses": {
+    "LIPS [big]": [
+     "makes it into a new document",
+     "makes it a new document",
+     "based on a new document",
+     "based on the new document",
+     "by sending you a new document"
+    ],
+    "LIPS [flare]": [
+     "make sense of a new document",
+     "make sense of the new document",
+     "makes it into a new document",
+     "makes sense of a new document",
+     "make sense of the new documents"
+    ],
+    "LIPS [braven]": [
+     "makes it into a new document i",
+     "makes it into a new document a",
+     "mix it into a new document i",
+     "makes it into a new document it",
+     "makes it into a new document the"
+    ]
+   },
+   "local_s": 0.8840374579885975,
+   "encode_s": 0.4132254169671796,
+   "search_s": 0.4708120410214178,
+   "how": "combined",
+   "text": "make this into a new document",
+   "cloud_s": 1.1806347080273554,
+   "usage": {
+    "input_tokens": 392,
+    "input_tokens_details": {
+     "cache_write_tokens": 0,
+     "cache_write_tokens_details": {
+      "ttl_12h_tokens": 0,
+      "ttl_30m_tokens": 0
+     },
+     "cached_tokens": 0
+    },
+    "output_tokens": 10,
+    "output_tokens_details": {
+     "reasoning_tokens": 0
+    },
+    "total_tokens": 402
+   },
+   "key": "g8_1",
+   "ref": "paste it into a new document",
+   "crop_s": 0.0170693330001086,
+   "clip_s": 3.68,
+   "skydive_s": 0.0,
+   "total_s": 2.4817414990160613
+  },
+  {
+   "guesses": {
+    "LIPS [big]": [
+     "turn the page of the word into a face",
+     "turn the pages of the word into a face",
+     "turn to the page of the world and you will find it",
+     "turn to the page of the word in your face",
+     "turn to the pages of the world and you will find it"
+    ],
+    "LIPS [flare]": [
+     "torture is passion for moral reflection",
+     "torture is passionate for moral reflection",
+     "torture is passionate for morality reflection",
+     "torture is passion for morals reflection",
+     "choice is passionate for moral reflection"
+    ],
+    "LIPS [braven]": [
+     "george the pace of the world we face the",
+     "george the pace of the world we faced we",
+     "the choice and the pace of the world we faced i",
+     "ns george the pace of the world we faced we",
+     "ns george the pace of the world we face i"
+    ]
+   },
+   "local_s": 1.202504583983682,
+   "encode_s": 0.49694574996829033,
+   "search_s": 0.7055588340153918,
+   "how": "combined",
+   "text": "search this page for the word reflection",
+   "cloud_s": 2.377974584000185,
+   "usage": {
+    "input_tokens": 431,
+    "input_tokens_details": {
+     "cache_write_tokens": 0,
+     "cache_write_tokens_details": {
+      "ttl_12h_tokens": 0,
+      "ttl_30m_tokens": 0
+     },
+     "cached_tokens": 0
+    },
+    "output_tokens": 54,
+    "output_tokens_details": {
+     "reasoning_tokens": 41
+    },
+    "total_tokens": 485
+   },
+   "key": "g9_1",
+   "ref": "search this page for the word refund",
+   "crop_s": 0.020908125006826594,
+   "clip_s": 4.68,
+   "skydive_s": 0.0,
+   "total_s": 4.001387292990694
+  }
+ ]
+}
